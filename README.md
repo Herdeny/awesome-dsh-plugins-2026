@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-11-27](https://img.shields.io/badge/last--updated-2026--11--27-brightgreen.svg)
-![Projects: 352](https://img.shields.io/badge/projects-352-orange.svg)
+![Last updated: 2026-11-30](https://img.shields.io/badge/last--updated-2026--11--30-brightgreen.svg)
+![Projects: 354](https://img.shields.io/badge/projects-354-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **352 个项目**：主目录 321 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **354 个项目**：主目录 323 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -248,6 +248,7 @@
 - [FeatherHunter/dsh-opencode-palette](https://github.com/FeatherHunter/dsh-opencode-palette) - 为长时间编程准备的 38 款 opencode 护眼配色，一键换上 DSH (⭐23) · `主题`
 - [ggbond2424648901/deep-whale-day-night-theme](https://github.com/ggbond2424648901/deep-whale-day-night-theme) - 完整 Deep Whale 昼夜主题 UI 包，含鲸鱼主视觉 (⭐107) 🛡️QC:66 🟡 · `主题`
 - [HeiGeAi/deepseek-harness-skin](https://github.com/HeiGeAi/deepseek-harness-skin) - DSH 换肤系统：21 套内置皮肤 + 一张图生成整套配色的自定义皮肤，数据源驱动、保对比度推导、构建期校验可读性 (⭐51) · `主题`
+- [Izunamori/dsh-oled-theme](https://github.com/Izunamori/dsh-oled-theme) - 将深色模式的聊天与侧栏表面改为纯黑及中性暗色，浅色模式不变；启用时保存深色偏好，可再切换 Light/System。通过本地 link 安装，版本门限为 DSH 0.2.2-rc.1 (⭐0) · `主题`
 - [kingao294/dsh-skin](https://github.com/kingao294/dsh-skin) - 皮肤切换器 + 自定义壁纸 (⭐19) 🛡️QC:64 🟡 · `主题`
 - [LAN-TINA-WS/dsh-gui-customization](https://github.com/LAN-TINA-WS/dsh-gui-customization) - DSH 时装工坊：主题配色/自定义背景/视频背景/可调氛围灯，中英双语 (⭐17) 🛡️QC:33 🟠 · `主题`
 - [LaplaceYoung/dsh-qq2006](https://github.com/LaplaceYoung/dsh-qq2006) - QQ2006 怀旧皮肤：注册 qq2006 主题、镜像 body[data-ds-skin]、完整素材与全局皮肤表 (⭐27) 🛡️QC:67 🟡 · `主题`
@@ -333,6 +334,7 @@
 - [Edison-A-N/dsh-session-journal](https://github.com/Edison-A-N/dsh-session-journal) - 侧栏工作日志：按任务整理会话、展示阶段与待办并跳转回合；摘要复用会话模型，可能产生调用费用（DSH 0.2.2-alpha.2 起） (⭐0) · `插件`
 - [hellodigua/dsh-emoji](https://github.com/hellodigua/dsh-emoji) - AI 回复自定义表情，支持 B 站、小红书、贴吧等多平台表情包 (⭐42) 🛡️QC:77 🟢 · `插件`
 - [HongMing-Huang/dsh-file-upload](https://github.com/HongMing-Huang/dsh-file-upload) - 文件消息插件：Claude 风格拖拽/回形针上传、内容嗅探、MarkItDown 文档转 Markdown（含 JS 兜底）、文本内联与 read_document 工具 (⭐24) · `插件`
+- [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) - 通过会话标题栏按钮或源码附带 CLI 将本地对话导出为 Markdown，默认不含思考和工具记录；支持保存对话框及下载回退，需 Node 22.15+，兼容 DSH 0.2.0-rc.2 至 0.2.2-rc.5，从 Git 仓库安装 (⭐0) · `插件`
 - [lsz-asd/dsh-plugin-session-delete](https://github.com/lsz-asd/dsh-plugin-session-delete) - 从 UI 删除 DSH 会话：头部危险按钮 + 侧栏会话菜单项，风险确认对话框、先停止运行中的 Agent、列表原地刷新 (⭐31) · `插件`
 - [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) - 导入 14+ 外部 Agent 聊天记录（Claude Code、Codex、ChatGPT、Cursor、Gemini、DSH 等）为可续聊会话 (⭐268) · `插件`
 - [taxueseek/dsh-files](https://github.com/taxueseek/dsh-files) - 双面文件插件：会话隔离的文件上传（彩色 composer 卡片）+ read_document 工具（文本/PDF/DOCX/XLSX，内容嗅探与 LRU 缓存），原生图片直传视觉模型 (⭐33) · `插件`
@@ -531,7 +533,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 321 个项目中，**82 个有历史评分记录（25.5%）**，239 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 323 个项目中，**82 个有历史评分记录（25.4%）**，241 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
