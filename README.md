@@ -37,12 +37,12 @@
 <!-- recent-additions:start -->
 | 收录日期 | 项目 | 用途 |
 | --- | --- | --- |
+| [2026-11-30](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/facb7d94cbcf3495d1f993281a295dac883dab23) | [Izunamori/dsh-oled-theme](https://github.com/Izunamori/dsh-oled-theme) | 纯黑深色表面与可选明暗模式 |
+| [2026-11-30](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/facb7d94cbcf3495d1f993281a295dac883dab23) | [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) | 从本地会话导出 Markdown |
 | [2026-11-27](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/a4b9a194025b90428f6f914d6cf50125b8dcd025) | [SPYfighting/dsh-science-plugin](https://github.com/SPYfighting/dsh-science-plugin) | 科研项目、专家与论文证据组织 |
 | [2026-11-27](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/a4b9a194025b90428f6f914d6cf50125b8dcd025) | [SPYfighting/dsh-science-review](https://github.com/SPYfighting/dsh-science-review) | 对照原文与执行记录审查回答 |
 | [2026-11-25](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/655dcfd16944e7bf34011dfd40d885b2640e1510) | [maci0/dsh-alias](https://github.com/maci0/dsh-alias) | 为常用命令和提示词定义别名 |
 | [2026-11-24](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/85a0da8cabe04311b503467b0a4c61b6176a0bd5) | [abworks-dev/dsh-plugin-ui-conventions](https://github.com/abworks-dev/dsh-plugin-ui-conventions) | 查阅共享界面的非官方协作约定 |
-| [2026-11-22](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/390c6927f413a49a8e5d2d71e83ae58aa1d87f19) | [pwkazn/dsh-model-reasoning-effort](https://github.com/pwkazn/dsh-model-reasoning-effort) | 批量设置自定义模型的推理档位 |
-| [2026-11-21](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/9573211a6c15bb3c57877ea469e456c98a8844bd) | [Eric782155/dsh-lilac-skin](https://github.com/Eric782155/dsh-lilac-skin) | 为 Web 界面叠加丁香紫配色 |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>

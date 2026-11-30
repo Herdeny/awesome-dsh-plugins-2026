@@ -320,5 +320,19 @@
     "commit": "a4b9a194025b90428f6f914d6cf50125b8dcd025",
     "zh": "对照原文与执行记录审查回答",
     "en": "Review replies against quotations and tool records"
+  },
+  {
+    "repo": "Izunamori/dsh-oled-theme",
+    "added_on": "2026-11-30",
+    "commit": "facb7d94cbcf3495d1f993281a295dac883dab23",
+    "zh": "纯黑深色表面与可选明暗模式",
+    "en": "Pure-black dark surfaces with Light/System options"
+  },
+  {
+    "repo": "hoshF/dsh-md-export",
+    "added_on": "2026-11-30",
+    "commit": "facb7d94cbcf3495d1f993281a295dac883dab23",
+    "zh": "从本地会话导出 Markdown",
+    "en": "Export local conversations to Markdown"
   }
 ]
