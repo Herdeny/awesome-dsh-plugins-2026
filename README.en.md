@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-11-30](https://img.shields.io/badge/last--updated-2026--11--30-brightgreen.svg)
-![Projects: 354](https://img.shields.io/badge/projects-354-orange.svg)
+![Last updated: 2026-12-01](https://img.shields.io/badge/last--updated-2026--12--01-brightgreen.svg)
+![Projects: 355](https://img.shields.io/badge/projects-355-orange.svg)
 
 <!-- catalog-summary:start -->
-**354 projects**: 323 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**355 projects**: 324 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -116,6 +116,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [JingHao-Leon/dsh-alpha-desk](https://github.com/JingHao-Leon/dsh-alpha-desk) - Alpha Desk: a compliance-first AI investment desk skill pack turning an agent session into multi-strategy fund backtesting & research (⭐39) · `Skill`
 - [KelaoHu/dsh-lowtide](https://github.com/KelaoHu/dsh-lowtide) - Time-shifting task delegation for DSH: plan tasks at leisure, let them run unattended off-peak and come back to a report; human-adjudicated, desktop + web (⭐157) · `Plugin`
 - [LayneChai/superpowers-dsh](https://github.com/LayneChai/superpowers-dsh) - Superpowers skills for DeepSeek Harness: TDD, debugging, planning and collaboration skills adapted from obra/superpowers (⭐88) · `Skill`
+- [LHCWN/dsh-triage-desk](https://github.com/LHCWN/dsh-triage-desk) - GitHub triage inbox for review and re-review requests, merge-ready PRs, failing CI and issues, with task prompts and terminal launches for local or SSH coding agents. Requires DSH >=0.2.2-rc.2 <0.3 and signed-in gh; agents and SSH need separate setup and may incur model fees (⭐2) · `Plugin`
 - [liceses/dsh-gitbash-preset](https://github.com/liceses/dsh-gitbash-preset) - One-click Git Bash (minimal mode) agent preset: maps DSH minimal mode's bash calls into a Git Bash environment (⭐135) · `Preset`
 - [linhut/gongwen-skill](https://github.com/linhut/gongwen-skill) - Full-pipeline Chinese official-document tool: GB/T 9704 format check/repair, content polish, templates, Markdown-to-doc conversion, fact verification; native DSH skill support (⭐41) · `Skill`
 - [loongsuite/dsh-plugin](https://github.com/loongsuite/dsh-plugin) - OpenTelemetry tracing for agent turns, model and tool calls, latency and token usage, with OTLP export (⭐24) · `Plugin`
@@ -533,7 +534,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 323 main-catalog projects, **82 have historical scores (25.4%)** and 241 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 324 main-catalog projects, **82 have historical scores (25.3%)** and 242 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

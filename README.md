@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-11-30](https://img.shields.io/badge/last--updated-2026--11--30-brightgreen.svg)
-![Projects: 354](https://img.shields.io/badge/projects-354-orange.svg)
+![Last updated: 2026-12-01](https://img.shields.io/badge/last--updated-2026--12--01-brightgreen.svg)
+![Projects: 355](https://img.shields.io/badge/projects-355-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **354 个项目**：主目录 323 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **355 个项目**：主目录 324 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -116,6 +116,7 @@
 - [JingHao-Leon/dsh-alpha-desk](https://github.com/JingHao-Leon/dsh-alpha-desk) - Alpha Desk：合规优先的 AI 投资台技能包，把 Agent 会话变成多策略基金回测与研究台 (⭐39) · `Skill`
 - [KelaoHu/dsh-lowtide](https://github.com/KelaoHu/dsh-lowtide) - 错峰任务委派插件：闲时把任务排好，让它们无人值守地在低峰时段跑完并交回报告，支持人工裁决，桌面端 + Web 端 (⭐157) · `插件`
 - [LayneChai/superpowers-dsh](https://github.com/LayneChai/superpowers-dsh) - Superpowers 技能包移植到 DSH：TDD、调试、规划与协作技能 (⭐88) · `Skill`
+- [LHCWN/dsh-triage-desk](https://github.com/LHCWN/dsh-triage-desk) - GitHub 待办台：汇总审查与重审请求、可合并 PR、失败 CI 和 Issue，可为本地或 SSH 编码代理准备任务提示并打开终端；需 DSH >=0.2.2-rc.2 <0.3 及已登录的 gh，代理与 SSH 需另行配置，可能产生模型费用 (⭐2) · `插件`
 - [liceses/dsh-gitbash-preset](https://github.com/liceses/dsh-gitbash-preset) - 一键安装「极简模式 (Git Bash)」agent preset：把 DSH 极简模式中的 bash 调用映射为 Git Bash 环境 (⭐135) · `预设`
 - [linhut/gongwen-skill](https://github.com/linhut/gongwen-skill) - 中文公文全流程处理工具：GB/T 9704 格式检查与修复、内容优化、模板生成、Markdown 转公文、事实核验，原生支持 DSH 技能系统 (⭐41) · `Skill`
 - [loongsuite/dsh-plugin](https://github.com/loongsuite/dsh-plugin) - OpenTelemetry 链路追踪：记录 Agent 回合、模型与工具调用、延迟和 Token 用量，支持 OTLP 导出 (⭐24) · `插件`
@@ -533,7 +534,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 323 个项目中，**82 个有历史评分记录（25.4%）**，241 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 324 个项目中，**82 个有历史评分记录（25.3%）**，242 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
