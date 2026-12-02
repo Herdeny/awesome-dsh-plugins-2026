@@ -341,5 +341,12 @@
     "commit": "9d539862a89dc35ce2f752c5b9fdac20e32ddcbf",
     "zh": "汇总 GitHub 审查、CI 与 Issue 待办",
     "en": "Collect GitHub review, CI and issue follow-ups"
+  },
+  {
+    "repo": "SpookySandwich/dsh-plugin-smooth-stream",
+    "added_on": "2026-12-02",
+    "commit": "748f2ad3ce742f4f6907411bd32f813bb9e3011d",
+    "zh": "分段呈现流式回复与动画跟随",
+    "en": "Reveal streamed replies in animated paragraph batches"
   }
 ]
