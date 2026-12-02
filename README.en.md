@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-01](https://img.shields.io/badge/last--updated-2026--12--01-brightgreen.svg)
-![Projects: 355](https://img.shields.io/badge/projects-355-orange.svg)
+![Last updated: 2026-12-02](https://img.shields.io/badge/last--updated-2026--12--02-brightgreen.svg)
+![Projects: 356](https://img.shields.io/badge/projects-356-orange.svg)
 
 <!-- catalog-summary:start -->
-**355 projects**: 324 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**356 projects**: 325 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -222,6 +222,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [polunzh/dsh-pin](https://github.com/polunzh/dsh-pin) - Pin workspaces and sidebar plugin panels; workspace order is saved by the host and panel preferences by the browser. Depends on internal DSH DOM and attempts to restore position on unpin (⭐0) · `Plugin`
 - [rison114514/dsh-endfield-ui](https://github.com/rison114514/dsh-endfield-ui) - Endfield-inspired industrial UI shell for DSH (unofficial fan theme): install with dsh plugin --profile web add (⭐55) · `Plugin`
 - [sanqi-normal/dsh-webui-market-plugin](https://github.com/sanqi-normal/dsh-webui-market-plugin) - Plugin market entry for DSH Web UI (⭐102) 🛡️QC:61 🟡 · `Plugin`
+- [SpookySandwich/dsh-plugin-smooth-stream](https://github.com/SpookySandwich/dsh-plugin-smooth-stream) - Reveal Web streaming replies in paragraph batches with eight entrance animations, smooth follow and reasoning-line summaries. Browser-local settings; disable to restore native rendering. Version 1.6.8 declares DSH 0.2.3-alpha.3 support, excludes script isolation and makes no additional model calls (⭐11) · `Plugin`
 - [stallenlu/dsh-sticky-notes](https://github.com/stallenlu/dsh-sticky-notes) - Browser-local sticky notes in a draggable floating panel and a sidebar page, with Markdown preview and image pasting (⭐1) · `Plugin`
 - [superltmajor-pixel/dsh-minimal-ui](https://github.com/superltmajor-pixel/dsh-minimal-ui) - Tighten the DSH Web sidebar and chat layout, hide idle controls, and show generation speed, cache hit rate and context usage in the composer toolbar (⭐2) · `Plugin`
 - [Tasihi89/dsh-talk-map](https://github.com/Tasihi89/dsh-talk-map) - Visual conversation map: sessions as cards on a whiteboard — drag to arrange, double-click to chat, draw an edge to fork with injected context (⭐80) · `Plugin`
@@ -534,7 +535,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 324 main-catalog projects, **82 have historical scores (25.3%)** and 242 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 325 main-catalog projects, **82 have historical scores (25.2%)** and 243 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

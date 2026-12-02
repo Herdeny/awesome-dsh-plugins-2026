@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-01](https://img.shields.io/badge/last--updated-2026--12--01-brightgreen.svg)
-![Projects: 355](https://img.shields.io/badge/projects-355-orange.svg)
+![Last updated: 2026-12-02](https://img.shields.io/badge/last--updated-2026--12--02-brightgreen.svg)
+![Projects: 356](https://img.shields.io/badge/projects-356-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **355 个项目**：主目录 324 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **356 个项目**：主目录 325 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -222,6 +222,7 @@
 - [polunzh/dsh-pin](https://github.com/polunzh/dsh-pin) - 将工作区和侧栏插件面板置顶；工作区排序写回宿主，面板偏好保存在浏览器。依赖 DSH 内部 DOM，取消置顶时尝试恢复位置 (⭐0) · `插件`
 - [rison114514/dsh-endfield-ui](https://github.com/rison114514/dsh-endfield-ui) - 终末地风格工业 UI 外壳（非官方粉丝主题）：dsh plugin --profile web add 一键安装 (⭐55) · `插件`
 - [sanqi-normal/dsh-webui-market-plugin](https://github.com/sanqi-normal/dsh-webui-market-plugin) - 面向 DSH Web UI 的插件市场入口 (⭐102) 🛡️QC:61 🟡 · `插件`
+- [SpookySandwich/dsh-plugin-smooth-stream](https://github.com/SpookySandwich/dsh-plugin-smooth-stream) - 将 Web 流式回复按段批量呈现，提供八种入场动画、平滑跟随和思考行摘要；设置保存在浏览器本地，可关闭恢复原生显示。1.6.8 声明适配 DSH 0.2.3-alpha.3，不支持脚本隔离，不额外调用模型 (⭐11) · `插件`
 - [stallenlu/dsh-sticky-notes](https://github.com/stallenlu/dsh-sticky-notes) - 浏览器本地便签，提供拖动悬浮面板和侧栏页面，支持 Markdown 预览与粘贴图片 (⭐1) · `插件`
 - [superltmajor-pixel/dsh-minimal-ui](https://github.com/superltmajor-pixel/dsh-minimal-ui) - 收紧 DSH Web 的侧栏和对话排版，隐藏闲置控件，并在输入工具栏显示生成速度、缓存命中率和上下文占用 (⭐2) · `插件`
 - [Tasihi89/dsh-talk-map](https://github.com/Tasihi89/dsh-talk-map) - 可视化对话地图：会话以卡片呈现在白板上，拖拽排列、双击聊天、连线分叉注入上下文 (⭐80) · `插件`
@@ -534,7 +535,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 324 个项目中，**82 个有历史评分记录（25.3%）**，242 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 325 个项目中，**82 个有历史评分记录（25.2%）**，243 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
