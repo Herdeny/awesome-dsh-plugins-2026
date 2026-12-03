@@ -348,5 +348,12 @@
     "commit": "748f2ad3ce742f4f6907411bd32f813bb9e3011d",
     "zh": "分段呈现流式回复与动画跟随",
     "en": "Reveal streamed replies in animated paragraph batches"
+  },
+  {
+    "repo": "YaoZhang0224/dsh-slash-menu",
+    "added_on": "2026-12-03",
+    "commit": "c5d848c44fc3c31f7f038b454f4ecef1bf416764",
+    "zh": "从菜单把斜杠指令与技能写入草稿",
+    "en": "Insert slash commands and session skills into drafts"
   }
 ]

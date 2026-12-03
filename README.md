@@ -37,12 +37,12 @@
 <!-- recent-additions:start -->
 | 收录日期 | 项目 | 用途 |
 | --- | --- | --- |
+| [2026-12-03](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/c5d848c44fc3c31f7f038b454f4ecef1bf416764) | [YaoZhang0224/dsh-slash-menu](https://github.com/YaoZhang0224/dsh-slash-menu) | 从菜单把斜杠指令与技能写入草稿 |
 | [2026-12-02](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/748f2ad3ce742f4f6907411bd32f813bb9e3011d) | [SpookySandwich/dsh-plugin-smooth-stream](https://github.com/SpookySandwich/dsh-plugin-smooth-stream) | 分段呈现流式回复与动画跟随 |
 | [2026-12-01](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/9d539862a89dc35ce2f752c5b9fdac20e32ddcbf) | [LHCWN/dsh-triage-desk](https://github.com/LHCWN/dsh-triage-desk) | 汇总 GitHub 审查、CI 与 Issue 待办 |
 | [2026-11-30](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/facb7d94cbcf3495d1f993281a295dac883dab23) | [Izunamori/dsh-oled-theme](https://github.com/Izunamori/dsh-oled-theme) | 纯黑深色表面与可选明暗模式 |
 | [2026-11-30](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/facb7d94cbcf3495d1f993281a295dac883dab23) | [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) | 从本地会话导出 Markdown |
 | [2026-11-27](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/a4b9a194025b90428f6f914d6cf50125b8dcd025) | [SPYfighting/dsh-science-plugin](https://github.com/SPYfighting/dsh-science-plugin) | 科研项目、专家与论文证据组织 |
-| [2026-11-27](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/a4b9a194025b90428f6f914d6cf50125b8dcd025) | [SPYfighting/dsh-science-review](https://github.com/SPYfighting/dsh-science-review) | 对照原文与执行记录审查回答 |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>
