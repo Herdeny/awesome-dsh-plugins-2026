@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-02](https://img.shields.io/badge/last--updated-2026--12--02-brightgreen.svg)
-![Projects: 356](https://img.shields.io/badge/projects-356-orange.svg)
+![Last updated: 2026-12-03](https://img.shields.io/badge/last--updated-2026--12--03-brightgreen.svg)
+![Projects: 357](https://img.shields.io/badge/projects-357-orange.svg)
 
 <!-- catalog-summary:start -->
-**356 projects**: 325 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**357 projects**: 326 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -229,6 +229,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [TLEWA/dsh-sidebar-organizer](https://github.com/TLEWA/dsh-sidebar-organizer) - Drag to reorder or tuck away controls across seven UI areas, with layout import/export and sync between desktop and Web (DSH ≥ 0.2.1-rc.3) (⭐1) · `Plugin`
 - [william-jin-cmu/dsh-stickers](https://github.com/william-jin-cmu/dsh-stickers) - Bidirectional sticker reactions between user and agent (⭐23) 🛡️QC:66 🟡 · `Plugin`
 - [xuanyuanzhifeng/dsh-plugin-agent-workflow](https://github.com/xuanyuanzhifeng/dsh-plugin-agent-workflow) - Workflow tab for the DSH Web UI: per-turn execution chains of model requests, responses and tool calls, with token & cache stats (⭐133) · `Plugin`
+- [YaoZhang0224/dsh-slash-menu](https://github.com/YaoZhang0224/dsh-slash-menu) - Composer slash-command menu and current-session skills; install v1.0.3 via the Release package, upstream-tested on DSH 0.2.2-rc.5; draft insertion only, with complete control commands replacing the existing draft (⭐0) · `Plugin`
 - [YEYEYEYESHIFU/dsh-result-only-view](https://github.com/YEYEYEYESHIFU/dsh-result-only-view) - Collapse reasoning and tool activity to emphasize final replies, with expandable traces and live summaries (⭐2) · `Plugin`
 - [YEYEYEYESHIFU/dsh-session-hotkeys](https://github.com/YEYEYEYESHIFU/dsh-session-hotkeys) - Configurable shortcuts for switching, pinning and managing sessions, with Windows and macOS presets (tested upstream on DSH 0.1.5-rc.2 and 0.2.0-rc.2) (⭐3) · `Plugin`
 - [yyyyukari/dsh-plugin-workshop](https://github.com/yyyyukari/dsh-plugin-workshop) - Steam Workshop-style plugin browser for the DSH Web UI: zero-server GitHub-powered search, trending windows, bilingual translation and tiered one-click install/update/uninstall (⭐25) · `Plugin`
@@ -535,7 +536,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 325 main-catalog projects, **82 have historical scores (25.2%)** and 243 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 326 main-catalog projects, **82 have historical scores (25.2%)** and 244 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
