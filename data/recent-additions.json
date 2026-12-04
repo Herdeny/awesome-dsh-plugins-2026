@@ -355,5 +355,12 @@
     "commit": "c5d848c44fc3c31f7f038b454f4ecef1bf416764",
     "zh": "从菜单把斜杠指令与技能写入草稿",
     "en": "Insert slash commands and session skills into drafts"
+  },
+  {
+    "repo": "oceanz0312/dsh-lovideo",
+    "added_on": "2026-12-04",
+    "commit": "67d3bc9f4fd4527eb0c2080d1913ca1fa8abbde0",
+    "zh": "用模型生成分镜并在本机渲染 MP4",
+    "en": "Generate storyboards with a model and render MP4 locally"
   }
 ]
