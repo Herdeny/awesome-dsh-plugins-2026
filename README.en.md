@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-03](https://img.shields.io/badge/last--updated-2026--12--03-brightgreen.svg)
-![Projects: 357](https://img.shields.io/badge/projects-357-orange.svg)
+![Last updated: 2026-12-04](https://img.shields.io/badge/last--updated-2026--12--04-brightgreen.svg)
+![Projects: 358](https://img.shields.io/badge/projects-358-orange.svg)
 
 <!-- catalog-summary:start -->
-**357 projects**: 326 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**358 projects**: 327 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -157,6 +157,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [kwhi6693-web/photo-abstract-editorial](https://github.com/kwhi6693-web/photo-abstract-editorial) - Photo-to-editorial Skill with Original (Codex) and V3 Adaptive editions: scene-aware layouts, creative controls and strict-fidelity compositing (⭐97) · `Skill`
 - [LaplaceYoung/dsh-directorx](https://github.com/LaplaceYoung/dsh-directorx) - DirectorX as a DeepSeek Harness plugin: AI video/image/audio skills, a knowledge corpus and configurable vision/image/video/audio model tools (⭐29) · `Plugin`
 - [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) - dsh-Openwrite: OpenWrite's novel-writing plugin for DeepSeek Harness — unified creation Agent, 90 fiction tools, a native workbench and a standard review DAG (⭐691) · `Plugin`
+- [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - Uses a configured model to generate storyboards and subtitles, then renders and exports MP4 locally via a browser and FFmpeg (⭐6) · `Plugin`
 - [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) - Generate images directly in DeepSeek Harness chats (⭐320) · `Plugin`
 - [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) - Novel writing and short-drama production for DSH, powered by Oh Story and Drama Skills (⭐649) · `Mixed`
 - [zhaiyateng/dsh-design-skills](https://github.com/zhaiyateng/dsh-design-skills) - Design-aesthetics skill pack for DSH: dark-saas, Apple-minimal, neo-neumorphism, brutalism, glassmorphism and Japanese-minimal — keeps vibe-coded sites off the AI look (⭐22) · `Skill`
@@ -536,7 +537,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 326 main-catalog projects, **82 have historical scores (25.2%)** and 244 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 327 main-catalog projects, **82 have historical scores (25.1%)** and 245 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
