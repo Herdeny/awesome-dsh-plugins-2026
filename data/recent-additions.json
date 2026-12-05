@@ -376,5 +376,12 @@
     "commit": "573688b34d2562cfa98909f4a53fe6cb9fcdb61a",
     "zh": "断点续写长篇小说并导出互动档案",
     "en": "Resume long-form fiction and export an interactive archive"
+  },
+  {
+    "repo": "Herdeny/dsh-quickfind",
+    "added_on": "2026-12-05",
+    "commit": "59ddac2e6d9311f9c021386a7aab4ec1ae33f23d",
+    "zh": "在本机查找对话，支持拼音、容错与离线语义",
+    "en": "Find chats locally with pinyin, typo tolerance and offline semantics"
   }
 ]
