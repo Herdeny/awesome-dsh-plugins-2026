@@ -8,10 +8,10 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-05](https://img.shields.io/badge/last--updated-2026--12--05-brightgreen.svg)
-![Projects: 360](https://img.shields.io/badge/projects-360-orange.svg)
+![Projects: 361](https://img.shields.io/badge/projects-361-orange.svg)
 
 <!-- catalog-summary:start -->
-**360 projects**: 329 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**361 projects**: 330 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -338,6 +338,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [Chinesezjc/dsh-interconnect](https://github.com/Chinesezjc/dsh-interconnect) - Cross-instance message/event handoff plugins for DSH: interconnect service and tools linking multiple DSH instances (⭐35) · `Plugin`
 - [Edison-A-N/dsh-session-journal](https://github.com/Edison-A-N/dsh-session-journal) - Sidebar work journal grouping turns by task, with phases, open items and turn navigation. Optional summaries use the session model and may incur fees (DSH 0.2.2-alpha.2+) (⭐0) · `Plugin`
 - [hellodigua/dsh-emoji](https://github.com/hellodigua/dsh-emoji) - Custom emoji for AI replies: Bilibili, Xiaohongshu, Tieba and more (⭐42) 🛡️QC:77 🟢 · `Plugin`
+- [Herdeny/dsh-quickfind](https://github.com/Herdeny/dsh-quickfind) - Local chat history search: in-chat Find, global title and message search, full-pinyin and initials, typo tolerance, and offline BGE semantic search. Supports macOS/Windows desktop and local DSH Web on Linux; no extra API key (⭐1) · `Plugin`
 - [HongMing-Huang/dsh-file-upload](https://github.com/HongMing-Huang/dsh-file-upload) - File-message plugin: Claude-style drag-and-drop / paperclip upload, content sniffing, MarkItDown document-to-Markdown conversion with a JS fallback, text inlining and a read_document tool (⭐24) · `Plugin`
 - [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) - Export local conversations to Markdown through a session-header button or the source checkout CLI, omitting reasoning and tools by default. Save-dialog and download fallback; requires Node 22.15+, supports DSH 0.2.0-rc.2 through 0.2.2-rc.5, and installs from Git (⭐0) · `Plugin`
 - [lsz-asd/dsh-plugin-session-delete](https://github.com/lsz-asd/dsh-plugin-session-delete) - Delete DeepSeek Harness sessions from the UI: header danger button + sidebar session-row menu, risk-consent dialog, stops running agents first, in-place list refresh (⭐31) · `Plugin`
@@ -539,7 +540,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 329 main-catalog projects, **82 have historical scores (24.9%)** and 247 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 330 main-catalog projects, **82 have historical scores (24.8%)** and 248 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

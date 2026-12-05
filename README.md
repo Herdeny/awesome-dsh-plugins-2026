@@ -8,10 +8,10 @@
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-05](https://img.shields.io/badge/last--updated-2026--12--05-brightgreen.svg)
-![Projects: 360](https://img.shields.io/badge/projects-360-orange.svg)
+![Projects: 361](https://img.shields.io/badge/projects-361-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **360 个项目**：主目录 329 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **361 个项目**：主目录 330 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -338,6 +338,7 @@
 - [Chinesezjc/dsh-interconnect](https://github.com/Chinesezjc/dsh-interconnect) - DSH 跨实例消息/事件交接插件：interconnect 服务与工具，打通多个 DSH 实例 (⭐35) · `插件`
 - [Edison-A-N/dsh-session-journal](https://github.com/Edison-A-N/dsh-session-journal) - 侧栏工作日志：按任务整理会话、展示阶段与待办并跳转回合；摘要复用会话模型，可能产生调用费用（DSH 0.2.2-alpha.2 起） (⭐0) · `插件`
 - [hellodigua/dsh-emoji](https://github.com/hellodigua/dsh-emoji) - AI 回复自定义表情，支持 B 站、小红书、贴吧等多平台表情包 (⭐42) 🛡️QC:77 🟢 · `插件`
+- [Herdeny/dsh-quickfind](https://github.com/Herdeny/dsh-quickfind) - 本地聊天历史搜索：会话内定位、全局标题与正文、拼音全拼与首字母、错字容错和离线 BGE 语义搜索；支持 macOS/Windows 桌面端及 Linux 本地 DSH Web，无需额外 API Key (⭐1) · `插件`
 - [HongMing-Huang/dsh-file-upload](https://github.com/HongMing-Huang/dsh-file-upload) - 文件消息插件：Claude 风格拖拽/回形针上传、内容嗅探、MarkItDown 文档转 Markdown（含 JS 兜底）、文本内联与 read_document 工具 (⭐24) · `插件`
 - [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) - 通过会话标题栏按钮或源码附带 CLI 将本地对话导出为 Markdown，默认不含思考和工具记录；支持保存对话框及下载回退，需 Node 22.15+，兼容 DSH 0.2.0-rc.2 至 0.2.2-rc.5，从 Git 仓库安装 (⭐0) · `插件`
 - [lsz-asd/dsh-plugin-session-delete](https://github.com/lsz-asd/dsh-plugin-session-delete) - 从 UI 删除 DSH 会话：头部危险按钮 + 侧栏会话菜单项，风险确认对话框、先停止运行中的 Agent、列表原地刷新 (⭐31) · `插件`
@@ -539,7 +540,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 329 个项目中，**82 个有历史评分记录（24.9%）**，247 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 330 个项目中，**82 个有历史评分记录（24.8%）**，248 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
