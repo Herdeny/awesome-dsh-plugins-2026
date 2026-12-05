@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-04](https://img.shields.io/badge/last--updated-2026--12--04-brightgreen.svg)
-![Projects: 359](https://img.shields.io/badge/projects-359-orange.svg)
+![Last updated: 2026-12-05](https://img.shields.io/badge/last--updated-2026--12--05-brightgreen.svg)
+![Projects: 360](https://img.shields.io/badge/projects-360-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **359 个项目**：主目录 328 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **360 个项目**：主目录 329 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -153,6 +153,7 @@
 - [439436269-ctrl/dsh-preview-stl](https://github.com/439436269-ctrl/dsh-preview-stl) - 侧栏 STL 网格预览，支持二进制与 ASCII 格式、交互式 3D 视图以及尺寸、体积和闭合性分析（需要 WebGL） (⭐0) · `插件`
 - [devin-axis/deepseek-design](https://github.com/devin-axis/deepseek-design) - 可编辑设计系统，支持 AI 生成、可视化编辑、模板市场与 PPT (⭐1638) 🛡️QC:17 🔴 · `插件`
 - [EthanYoQ/AI-Novel-Writer](https://github.com/EthanYoQ/AI-Novel-Writer) - AI 小说创作软件：把灵感、角色、世界观、大纲、章节写作、审稿与修稿组织成可控流程，提供 Windows/macOS 桌面版、Ollama 集成与 DSH 插件预览 (⭐806) · `复合项目`
+- [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) - 长篇小说分阶段选模、断点续写与连贯性审校，可导出本地互动 HTML 阅读档案；npm 安装，需 DSH 0.2.2-rc.3 至 0.3.0 以下及 Node 22.19+（22.x）或 24+ (⭐13) · `插件`
 - [kingselyjoe/video-shotcraft-dsh](https://github.com/kingselyjoe/video-shotcraft-dsh) - 面向 DSH 的电影感产品视频 Agent Skill：152 张镜头配方卡、Remotion 模板、代码组件与音频资产 (⭐23) · `Skill`
 - [kwhi6693-web/photo-abstract-editorial](https://github.com/kwhi6693-web/photo-abstract-editorial) - 照片转杂志编辑风 Skill：场景感知布局、创意控制与严格保真合成，含 Codex 原版与 V3 自适应版 (⭐97) · `Skill`
 - [LaplaceYoung/dsh-directorx](https://github.com/LaplaceYoung/dsh-directorx) - DirectorX 的 DSH 插件版：AI 视频/图片/音频技能、知识语料库，以及可配置的视觉/图像/视频/音频模型工具 (⭐29) · `插件`
@@ -341,7 +342,7 @@
 - [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) - 通过会话标题栏按钮或源码附带 CLI 将本地对话导出为 Markdown，默认不含思考和工具记录；支持保存对话框及下载回退，需 Node 22.15+，兼容 DSH 0.2.0-rc.2 至 0.2.2-rc.5，从 Git 仓库安装 (⭐0) · `插件`
 - [lsz-asd/dsh-plugin-session-delete](https://github.com/lsz-asd/dsh-plugin-session-delete) - 从 UI 删除 DSH 会话：头部危险按钮 + 侧栏会话菜单项，风险确认对话框、先停止运行中的 Agent、列表原地刷新 (⭐31) · `插件`
 - [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) - 导入 14+ 外部 Agent 聊天记录（Claude Code、Codex、ChatGPT、Cursor、Gemini、DSH 等）为可续聊会话 (⭐268) · `插件`
-- [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) - 让 Agent 给你本人的手机打电话或发消息，口头回答转写后回到会话；需要付费的 /call-me 手机应用和托管服务 (⭐8) · `插件`
+- [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) - 向已配对手机打电话或发消息，口头回答转写后回到会话；需付费 /call-me 手机应用和托管服务，从 Git 安装（核对 v0.1.4） (⭐8) · `插件`
 - [taxueseek/dsh-files](https://github.com/taxueseek/dsh-files) - 双面文件插件：会话隔离的文件上传（彩色 composer 卡片）+ read_document 工具（文本/PDF/DOCX/XLSX，内容嗅探与 LRU 缓存），原生图片直传视觉模型 (⭐33) · `插件`
 - [THEWOLFWALKER/dsh-notifier](https://github.com/THEWOLFWALKER/dsh-notifier) - 统一通知推送插件：一个 notify() API，8 个渠道适配器（Telegram/钉钉/飞书/微信推送/Bark/Webhook 等），自动与手动双触发 (⭐88) · `插件`
 - [Totoro-qaq/dsh-plugin-bridge](https://github.com/Totoro-qaq/dsh-plugin-bridge) - 跨预设会话迁移插件：固定结构交接保留状态、源模型意图与未解决图像，迁移前可预览 (⭐163) · `插件`
@@ -538,7 +539,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 328 个项目中，**82 个有历史评分记录（25.0%）**，246 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 329 个项目中，**82 个有历史评分记录（24.9%）**，247 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-04](https://img.shields.io/badge/last--updated-2026--12--04-brightgreen.svg)
-![Projects: 359](https://img.shields.io/badge/projects-359-orange.svg)
+![Last updated: 2026-12-05](https://img.shields.io/badge/last--updated-2026--12--05-brightgreen.svg)
+![Projects: 360](https://img.shields.io/badge/projects-360-orange.svg)
 
 <!-- catalog-summary:start -->
-**359 projects**: 328 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**360 projects**: 329 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -153,6 +153,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [439436269-ctrl/dsh-preview-stl](https://github.com/439436269-ctrl/dsh-preview-stl) - Sidebar preview for binary and ASCII STL meshes, with interactive 3D viewing, size, volume and watertightness analysis. Requires WebGL (⭐0) · `Plugin`
 - [devin-axis/deepseek-design](https://github.com/devin-axis/deepseek-design) - Editable design system: AI generation, visual editing, template marketplace and PPT (⭐1638) 🛡️QC:17 🔴 · `Plugin`
 - [EthanYoQ/AI-Novel-Writer](https://github.com/EthanYoQ/AI-Novel-Writer) - AI novel-writing software: turns inspiration, characters, worldbuilding, outlines, drafting, review and revision into a controllable workflow; Windows/macOS desktop apps, Ollama integration and a DSH plugin preview (⭐806) · `Mixed`
+- [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) - Stage-specific models for long fiction, resumable drafts, and continuity reviews, with a local interactive HTML archive. npm install; needs DSH 0.2.2-rc.3 to below 0.3.0 and Node 22.19+ on 22.x or 24+ (⭐13) · `Plugin`
 - [kingselyjoe/video-shotcraft-dsh](https://github.com/kingselyjoe/video-shotcraft-dsh) - Cinematic product-video Agent Skill for DSH: 152 shot recipe cards, Remotion templates, code components and audio assets (⭐23) · `Skill`
 - [kwhi6693-web/photo-abstract-editorial](https://github.com/kwhi6693-web/photo-abstract-editorial) - Photo-to-editorial Skill with Original (Codex) and V3 Adaptive editions: scene-aware layouts, creative controls and strict-fidelity compositing (⭐97) · `Skill`
 - [LaplaceYoung/dsh-directorx](https://github.com/LaplaceYoung/dsh-directorx) - DirectorX as a DeepSeek Harness plugin: AI video/image/audio skills, a knowledge corpus and configurable vision/image/video/audio model tools (⭐29) · `Plugin`
@@ -341,7 +342,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) - Export local conversations to Markdown through a session-header button or the source checkout CLI, omitting reasoning and tools by default. Save-dialog and download fallback; requires Node 22.15+, supports DSH 0.2.0-rc.2 through 0.2.2-rc.5, and installs from Git (⭐0) · `Plugin`
 - [lsz-asd/dsh-plugin-session-delete](https://github.com/lsz-asd/dsh-plugin-session-delete) - Delete DeepSeek Harness sessions from the UI: header danger button + sidebar session-row menu, risk-consent dialog, stops running agents first, in-place list refresh (⭐31) · `Plugin`
 - [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) - Import chat histories from 14+ external agents (Claude Code, Codex, ChatGPT, Cursor, Gemini, DSH and more) as resumable sessions (⭐268) · `Plugin`
-- [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) - Rings or texts your own phone; the spoken answer is transcribed back into the run. Needs the paid /call-me app and its hosted service (⭐8) · `Plugin`
+- [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) - Call or message your paired phone and return transcribed replies to the session; requires the paid /call-me mobile app and hosted service. Git install (v0.1.4 reviewed) (⭐8) · `Plugin`
 - [taxueseek/dsh-files](https://github.com/taxueseek/dsh-files) - Dual-face file plugin: session-isolated uploads with colorful composer cards + read_document tool (text/PDF/DOCX/XLSX with content sniffing and LRU cache); native image passthrough for vision models (⭐33) · `Plugin`
 - [THEWOLFWALKER/dsh-notifier](https://github.com/THEWOLFWALKER/dsh-notifier) - Unified notification push for DeepSeek Harness: one minimal notify() API with 8 channel adapters (Telegram/DingTalk/Feishu/WeChat/Bark/webhook...), auto and manual triggers (⭐88) · `Plugin`
 - [Totoro-qaq/dsh-plugin-bridge](https://github.com/Totoro-qaq/dsh-plugin-bridge) - Previewable cross-preset session migration: fixed-schema handoffs preserve state, source-model intent and unresolved images (⭐163) · `Plugin`
@@ -538,7 +539,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 328 main-catalog projects, **82 have historical scores (25.0%)** and 246 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 329 main-catalog projects, **82 have historical scores (24.9%)** and 247 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
