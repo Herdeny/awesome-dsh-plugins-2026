@@ -8,10 +8,10 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-04](https://img.shields.io/badge/last--updated-2026--12--04-brightgreen.svg)
-![Projects: 358](https://img.shields.io/badge/projects-358-orange.svg)
+![Projects: 359](https://img.shields.io/badge/projects-359-orange.svg)
 
 <!-- catalog-summary:start -->
-**358 projects**: 327 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**359 projects**: 328 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -341,6 +341,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) - Export local conversations to Markdown through a session-header button or the source checkout CLI, omitting reasoning and tools by default. Save-dialog and download fallback; requires Node 22.15+, supports DSH 0.2.0-rc.2 through 0.2.2-rc.5, and installs from Git (⭐0) · `Plugin`
 - [lsz-asd/dsh-plugin-session-delete](https://github.com/lsz-asd/dsh-plugin-session-delete) - Delete DeepSeek Harness sessions from the UI: header danger button + sidebar session-row menu, risk-consent dialog, stops running agents first, in-place list refresh (⭐31) · `Plugin`
 - [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) - Import chat histories from 14+ external agents (Claude Code, Codex, ChatGPT, Cursor, Gemini, DSH and more) as resumable sessions (⭐268) · `Plugin`
+- [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) - Rings or texts your own phone; the spoken answer is transcribed back into the run. Needs the paid /call-me app and its hosted service (⭐8) · `Plugin`
 - [taxueseek/dsh-files](https://github.com/taxueseek/dsh-files) - Dual-face file plugin: session-isolated uploads with colorful composer cards + read_document tool (text/PDF/DOCX/XLSX with content sniffing and LRU cache); native image passthrough for vision models (⭐33) · `Plugin`
 - [THEWOLFWALKER/dsh-notifier](https://github.com/THEWOLFWALKER/dsh-notifier) - Unified notification push for DeepSeek Harness: one minimal notify() API with 8 channel adapters (Telegram/DingTalk/Feishu/WeChat/Bark/webhook...), auto and manual triggers (⭐88) · `Plugin`
 - [Totoro-qaq/dsh-plugin-bridge](https://github.com/Totoro-qaq/dsh-plugin-bridge) - Previewable cross-preset session migration: fixed-schema handoffs preserve state, source-model intent and unresolved images (⭐163) · `Plugin`
@@ -537,7 +538,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 327 main-catalog projects, **82 have historical scores (25.1%)** and 245 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 328 main-catalog projects, **82 have historical scores (25.0%)** and 246 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
