@@ -37,12 +37,12 @@
 <!-- recent-additions:start -->
 | 收录日期 | 项目 | 用途 |
 | --- | --- | --- |
+| [2026-12-05](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/c98150cc4d67a79dc224cf1f9991faef059fdc07) | [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) | 拨打配对手机并将口头回答转为文字 |
+| [2026-12-05](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/573688b34d2562cfa98909f4a53fe6cb9fcdb61a) | [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) | 断点续写长篇小说并导出互动档案 |
 | [2026-12-04](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/67d3bc9f4fd4527eb0c2080d1913ca1fa8abbde0) | [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) | 用模型生成分镜并在本机渲染 MP4 |
 | [2026-12-03](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/c5d848c44fc3c31f7f038b454f4ecef1bf416764) | [YaoZhang0224/dsh-slash-menu](https://github.com/YaoZhang0224/dsh-slash-menu) | 从菜单把斜杠指令与技能写入草稿 |
 | [2026-12-02](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/748f2ad3ce742f4f6907411bd32f813bb9e3011d) | [SpookySandwich/dsh-plugin-smooth-stream](https://github.com/SpookySandwich/dsh-plugin-smooth-stream) | 分段呈现流式回复与动画跟随 |
 | [2026-12-01](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/9d539862a89dc35ce2f752c5b9fdac20e32ddcbf) | [LHCWN/dsh-triage-desk](https://github.com/LHCWN/dsh-triage-desk) | 汇总 GitHub 审查、CI 与 Issue 待办 |
-| [2026-11-30](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/facb7d94cbcf3495d1f993281a295dac883dab23) | [Izunamori/dsh-oled-theme](https://github.com/Izunamori/dsh-oled-theme) | 纯黑深色表面与可选明暗模式 |
-| [2026-11-30](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/facb7d94cbcf3495d1f993281a295dac883dab23) | [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) | 从本地会话导出 Markdown |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>

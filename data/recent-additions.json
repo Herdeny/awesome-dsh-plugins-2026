@@ -362,5 +362,19 @@
     "commit": "67d3bc9f4fd4527eb0c2080d1913ca1fa8abbde0",
     "zh": "用模型生成分镜并在本机渲染 MP4",
     "en": "Generate storyboards with a model and render MP4 locally"
+  },
+  {
+    "repo": "radres/dsh-plugin-call-me",
+    "added_on": "2026-12-05",
+    "commit": "c98150cc4d67a79dc224cf1f9991faef059fdc07",
+    "zh": "拨打配对手机并将口头回答转为文字",
+    "en": "Call a paired phone and return a transcript"
+  },
+  {
+    "repo": "hldz-top/dsh-story-weaver",
+    "added_on": "2026-12-05",
+    "commit": "573688b34d2562cfa98909f4a53fe6cb9fcdb61a",
+    "zh": "断点续写长篇小说并导出互动档案",
+    "en": "Resume long-form fiction and export an interactive archive"
   }
 ]
