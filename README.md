@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-05](https://img.shields.io/badge/last--updated-2026--12--05-brightgreen.svg)
-![Projects: 361](https://img.shields.io/badge/projects-361-orange.svg)
+![Last updated: 2026-12-06](https://img.shields.io/badge/last--updated-2026--12--06-brightgreen.svg)
+![Projects: 362](https://img.shields.io/badge/projects-362-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **361 个项目**：主目录 330 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **362 个项目**：主目录 331 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -441,6 +441,7 @@
 - [micromilo/upstream-radar](https://github.com/micromilo/upstream-radar) - DSH 插件安全与依赖监控 (⭐12) 🛡️QC:41 🟠 · `插件`
 - [nanshan1995/dsh-plugin-market](https://github.com/nanshan1995/dsh-plugin-market) - 插件市场：安装前静态安全审计闸门 (⭐3) 🛡️QC:55 🟡 · `插件`
 - [PerryLink/dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) - Claude Code 风格声明式权限规则：有序 allow/deny/ask + 工具/参数/路径匹配，会话日志审计与热重载 (⭐113) · `插件`
+- [souvc/dsh-privacy](https://github.com/souvc/dsh-privacy) - 截图或录屏前遮挡 DSH 侧栏的工作区名称、路径和插件页的插件名，关闭后恢复；只改显示，不会遮挡聊天正文，更新检查访问 GitHub（Git 安装，核对 v0.3.1） (⭐3) · `插件`
 - [xiajiajun516/dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) - DSH 备份与恢复插件：导出/导入/迁移/同步完整配置、插件、MCP 服务器、技能与工作区，一键迁移到新机器 (⭐277) · `插件`
 - [Zhenyu98/dsh-context-doctor](https://github.com/Zhenyu98/dsh-context-doctor) - DSH 上下文注入审计插件：统计 AGENTS.md 指令链/技能目录/工具 schema 的 token 成本，检测重复与冲突；Web UI 圆环面板 + context_audit 工具 (⭐28) · `插件`
 - [ZSeven-W/dsh-harbor](https://github.com/ZSeven-W/dsh-harbor) - 已安装插件能力清单：源码定位、声明与检测结果比对、跨配置版本差异和变更快照，并提供升级预检 (⭐29) · `插件`
@@ -540,7 +541,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 330 个项目中，**82 个有历史评分记录（24.8%）**，248 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 331 个项目中，**82 个有历史评分记录（24.8%）**，249 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-05](https://img.shields.io/badge/last--updated-2026--12--05-brightgreen.svg)
-![Projects: 361](https://img.shields.io/badge/projects-361-orange.svg)
+![Last updated: 2026-12-06](https://img.shields.io/badge/last--updated-2026--12--06-brightgreen.svg)
+![Projects: 362](https://img.shields.io/badge/projects-362-orange.svg)
 
 <!-- catalog-summary:start -->
-**361 projects**: 330 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**362 projects**: 331 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -441,6 +441,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [micromilo/upstream-radar](https://github.com/micromilo/upstream-radar) - DSH plugin security and dependency monitoring (⭐12) 🛡️QC:41 🟠 · `Plugin`
 - [nanshan1995/dsh-plugin-market](https://github.com/nanshan1995/dsh-plugin-market) - Plugin market with pre-install static security audit gate (⭐3) 🛡️QC:55 🟡 · `Plugin`
 - [PerryLink/dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) - Claude Code-style declarative permission rules for DSH: ordered allow/deny/ask rules with tool, argument (glob/regex) and workspace-path matching, session-log audit and HMR reload (⭐113) · `Plugin`
+- [souvc/dsh-privacy](https://github.com/souvc/dsh-privacy) - Mask workspace names and paths in the DSH sidebar and plugin names on the plugins page before screenshots or recordings. Display-only, does not mask chat text; update checks contact GitHub (installed from Git; v0.3.1 verified from source) (⭐3) · `Plugin`
 - [xiajiajun516/dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) - DSH backup & restore plugin: export, import, migrate and sync full config, plugins, MCP servers, skills and workspace; one-click migration to another machine (⭐277) · `Plugin`
 - [Zhenyu98/dsh-context-doctor](https://github.com/Zhenyu98/dsh-context-doctor) - DSH context-injection audit plugin: token cost of AGENTS.md chains / skill catalogs / tool schemas, duplicate & conflict detection, Web UI donut panel + context_audit tool (⭐28) · `Plugin`
 - [ZSeven-W/dsh-harbor](https://github.com/ZSeven-W/dsh-harbor) - Installed-plugin capability inventory with source evidence, declared-versus-detected comparison, cross-profile version drift, change snapshots and upgrade preflight (⭐29) · `Plugin`
@@ -540,7 +541,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 330 main-catalog projects, **82 have historical scores (24.8%)** and 248 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 331 main-catalog projects, **82 have historical scores (24.8%)** and 249 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
