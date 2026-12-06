@@ -383,5 +383,12 @@
     "commit": "59ddac2e6d9311f9c021386a7aab4ec1ae33f23d",
     "zh": "在本机查找对话，支持拼音、容错与离线语义",
     "en": "Find chats locally with pinyin, typo tolerance and offline semantics"
+  },
+  {
+    "repo": "souvc/dsh-privacy",
+    "added_on": "2026-12-06",
+    "commit": "b265302f8509885293302761e18b30299384a843",
+    "zh": "截图前遮挡工作区名称、路径和插件名",
+    "en": "Mask workspace names, paths and plugin names before screenshots"
   }
 ]

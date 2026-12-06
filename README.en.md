@@ -37,12 +37,12 @@ The latest six additions. Dates link to catalog inclusion commits; this order is
 <!-- recent-additions:start -->
 | Added | Project | Purpose |
 | --- | --- | --- |
+| [2026-12-06](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/b265302f8509885293302761e18b30299384a843) | [souvc/dsh-privacy](https://github.com/souvc/dsh-privacy) | Mask workspace names, paths and plugin names before screenshots |
 | [2026-12-05](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/c98150cc4d67a79dc224cf1f9991faef059fdc07) | [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) | Call a paired phone and return a transcript |
 | [2026-12-05](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/573688b34d2562cfa98909f4a53fe6cb9fcdb61a) | [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) | Resume long-form fiction and export an interactive archive |
 | [2026-12-05](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/59ddac2e6d9311f9c021386a7aab4ec1ae33f23d) | [Herdeny/dsh-quickfind](https://github.com/Herdeny/dsh-quickfind) | Find chats locally with pinyin, typo tolerance and offline semantics |
 | [2026-12-04](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/67d3bc9f4fd4527eb0c2080d1913ca1fa8abbde0) | [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) | Generate storyboards with a model and render MP4 locally |
 | [2026-12-03](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/c5d848c44fc3c31f7f038b454f4ecef1bf416764) | [YaoZhang0224/dsh-slash-menu](https://github.com/YaoZhang0224/dsh-slash-menu) | Insert slash commands and session skills into drafts |
-| [2026-12-02](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/748f2ad3ce742f4f6907411bd32f813bb9e3011d) | [SpookySandwich/dsh-plugin-smooth-stream](https://github.com/SpookySandwich/dsh-plugin-smooth-stream) | Reveal streamed replies in animated paragraph batches |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>
