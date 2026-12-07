@@ -390,5 +390,12 @@
     "commit": "b265302f8509885293302761e18b30299384a843",
     "zh": "截图前遮挡工作区名称、路径和插件名",
     "en": "Mask workspace names, paths and plugin names before screenshots"
+  },
+  {
+    "repo": "MichengAI/dsh-btw",
+    "added_on": "2026-12-07",
+    "commit": "8b66a4247915bf179930557b36e74286cf34b785",
+    "zh": "在独立气泡旁问，不打断主任务",
+    "en": "Ask side questions without interrupting the main task"
   }
 ]
