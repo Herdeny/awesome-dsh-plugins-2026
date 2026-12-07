@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-06](https://img.shields.io/badge/last--updated-2026--12--06-brightgreen.svg)
-![Projects: 362](https://img.shields.io/badge/projects-362-orange.svg)
+![Last updated: 2026-12-07](https://img.shields.io/badge/last--updated-2026--12--07-brightgreen.svg)
+![Projects: 363](https://img.shields.io/badge/projects-363-orange.svg)
 
 <!-- catalog-summary:start -->
-**362 projects**: 331 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**363 projects**: 332 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -342,6 +342,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [HongMing-Huang/dsh-file-upload](https://github.com/HongMing-Huang/dsh-file-upload) - File-message plugin: Claude-style drag-and-drop / paperclip upload, content sniffing, MarkItDown document-to-Markdown conversion with a JS fallback, text inlining and a read_document tool (⭐24) · `Plugin`
 - [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) - Export local conversations to Markdown through a session-header button or the source checkout CLI, omitting reasoning and tools by default. Save-dialog and download fallback; requires Node 22.15+, supports DSH 0.2.0-rc.2 through 0.2.2-rc.5, and installs from Git (⭐0) · `Plugin`
 - [lsz-asd/dsh-plugin-session-delete](https://github.com/lsz-asd/dsh-plugin-session-delete) - Delete DeepSeek Harness sessions from the UI: header danger button + sidebar session-row menu, risk-consent dialog, stops running agents first, in-place list refresh (⭐31) · `Plugin`
+- [MichengAI/dsh-btw](https://github.com/MichengAI/dsh-btw) - Ask a side question from the current session via /btw or text selection in DSH Web and compatible desktop hosts. Answers stay in a separate bubble by default; an optional tool allowlist is configurable. Uses the session model (provider charges may apply); npm, v1.4.5 (⭐74) · `Plugin`
 - [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) - Import chat histories from 14+ external agents (Claude Code, Codex, ChatGPT, Cursor, Gemini, DSH and more) as resumable sessions (⭐268) · `Plugin`
 - [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) - Call or message your paired phone and return transcribed replies to the session; requires the paid /call-me mobile app and hosted service. Git install (v0.1.4 reviewed) (⭐8) · `Plugin`
 - [taxueseek/dsh-files](https://github.com/taxueseek/dsh-files) - Dual-face file plugin: session-isolated uploads with colorful composer cards + read_document tool (text/PDF/DOCX/XLSX with content sniffing and LRU cache); native image passthrough for vision models (⭐33) · `Plugin`
@@ -541,7 +542,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 331 main-catalog projects, **82 have historical scores (24.8%)** and 249 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 332 main-catalog projects, **82 have historical scores (24.7%)** and 250 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
