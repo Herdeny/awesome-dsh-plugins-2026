@@ -397,5 +397,12 @@
     "commit": "8b66a4247915bf179930557b36e74286cf34b785",
     "zh": "在独立气泡旁问，不打断主任务",
     "en": "Ask side questions without interrupting the main task"
+  },
+  {
+    "repo": "yanxuanm/dsh-mini-music-bar",
+    "added_on": "2026-12-11",
+    "commit": "3d944b58d5e3b2be5ad13c179dc4884ef0daa0b6",
+    "zh": "控制音乐播放并显示悬浮同步歌词",
+    "en": "Control music playback and show floating synced lyrics"
   }
 ]

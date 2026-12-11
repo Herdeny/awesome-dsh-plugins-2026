@@ -37,12 +37,12 @@
 <!-- recent-additions:start -->
 | 收录日期 | 项目 | 用途 |
 | --- | --- | --- |
+| [2026-12-11](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/3d944b58d5e3b2be5ad13c179dc4884ef0daa0b6) | [yanxuanm/dsh-mini-music-bar](https://github.com/yanxuanm/dsh-mini-music-bar) | 控制音乐播放并显示悬浮同步歌词 |
 | [2026-12-07](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/8b66a4247915bf179930557b36e74286cf34b785) | [MichengAI/dsh-btw](https://github.com/MichengAI/dsh-btw) | 在独立气泡旁问，不打断主任务 |
 | [2026-12-06](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/b265302f8509885293302761e18b30299384a843) | [souvc/dsh-privacy](https://github.com/souvc/dsh-privacy) | 截图前遮挡工作区名称、路径和插件名 |
 | [2026-12-05](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/c98150cc4d67a79dc224cf1f9991faef059fdc07) | [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) | 拨打配对手机并将口头回答转为文字 |
 | [2026-12-05](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/573688b34d2562cfa98909f4a53fe6cb9fcdb61a) | [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) | 断点续写长篇小说并导出互动档案 |
 | [2026-12-05](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/59ddac2e6d9311f9c021386a7aab4ec1ae33f23d) | [Herdeny/dsh-quickfind](https://github.com/Herdeny/dsh-quickfind) | 在本机查找对话，支持拼音、容错与离线语义 |
-| [2026-12-04](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/67d3bc9f4fd4527eb0c2080d1913ca1fa8abbde0) | [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) | 用模型生成分镜并在本机渲染 MP4 |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>
