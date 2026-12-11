@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-07](https://img.shields.io/badge/last--updated-2026--12--07-brightgreen.svg)
-![Projects: 363](https://img.shields.io/badge/projects-363-orange.svg)
+![Last updated: 2026-12-11](https://img.shields.io/badge/last--updated-2026--12--11-brightgreen.svg)
+![Projects: 364](https://img.shields.io/badge/projects-364-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **363 个项目**：主目录 332 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **364 个项目**：主目录 333 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -364,6 +364,7 @@
 - [Minglink/dsh-infinite-gen-3](https://github.com/Minglink/dsh-infinite-gen-3) - DeepSeek 专用「无限三代」破甲插件：稳定化破甲提示词 (⭐1062) · `插件`
 - [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) - 桌面宠物插件：透明动画、多宠物与自定义素材包，支持 DSH 会话状态联动和独立桌面窗口 (⭐4969) · `插件`
 - [stallenlu/dsh-game-center](https://github.com/stallenlu/dsh-game-center) - 在 DSH Web 侧栏打开小游戏库，在同一面板玩俄罗斯方块和警察抓小偷 (⭐1) · `插件`
+- [yanxuanm/dsh-mini-music-bar](https://github.com/yanxuanm/dsh-mini-music-bar) - macOS 上的 DSH Web 音乐控件：控制 Apple Music 或 Spotify 播放，支持悬浮同步歌词（联网查询 LRCLIB，需系统自动化权限） (⭐0) · `插件`
 - [yejiming/MuseAI](https://github.com/yejiming/MuseAI) - 创建 AI 角色、进入故事世界：聊天、冒险、穿书，支持 DeepSeek Harness 插件 (⭐590) 🛡️QC:38 🟠 · `插件`
 - [yyh-001/dsh-meme](https://github.com/yyh-001/dsh-meme) - 表情包插件：输入框选图、按情绪与关键词搜图、AI 学图和多图库管理，可通过 dsh-im 发送原生图片 (⭐455) · `插件`
 
@@ -542,7 +543,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 332 个项目中，**82 个有历史评分记录（24.7%）**，250 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 333 个项目中，**82 个有历史评分记录（24.6%）**，251 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-07](https://img.shields.io/badge/last--updated-2026--12--07-brightgreen.svg)
-![Projects: 363](https://img.shields.io/badge/projects-363-orange.svg)
+![Last updated: 2026-12-11](https://img.shields.io/badge/last--updated-2026--12--11-brightgreen.svg)
+![Projects: 364](https://img.shields.io/badge/projects-364-orange.svg)
 
 <!-- catalog-summary:start -->
-**363 projects**: 332 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**364 projects**: 333 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -364,6 +364,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [Minglink/dsh-infinite-gen-3](https://github.com/Minglink/dsh-infinite-gen-3) - "Infinite Gen 3" armor-breaking plugin for DeepSeek: stabilized jailbreak prompting (⭐1062) · `Plugin`
 - [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) - Animated desktop pets with multiple characters, custom pet packs and DSH session-state integration; supports browser overlays and standalone desktop windows (⭐4969) · `Plugin`
 - [stallenlu/dsh-game-center](https://github.com/stallenlu/dsh-game-center) - Open a game library from the DSH Web sidebar and play Tetris or Cops & Robbers in the same panel (⭐1) · `Plugin`
+- [yanxuanm/dsh-mini-music-bar](https://github.com/yanxuanm/dsh-mini-music-bar) - Music controls for Apple Music or Spotify in DSH Web on macOS, with floating synced lyrics (LRCLIB lookup and macOS Automation permission) (⭐0) · `Plugin`
 - [yejiming/MuseAI](https://github.com/yejiming/MuseAI) - Create AI characters and step into story worlds — chat, adventure, transmigrate; supports DeepSeek Harness plugins (⭐590) 🛡️QC:38 🟠 · `Plugin`
 - [yyh-001/dsh-meme](https://github.com/yyh-001/dsh-meme) - Meme plugin with a composer picker, emotion and keyword search, AI-assisted image cataloging and multiple packs; native image delivery through dsh-im (⭐455) · `Plugin`
 
@@ -542,7 +543,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 332 main-catalog projects, **82 have historical scores (24.7%)** and 250 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 333 main-catalog projects, **82 have historical scores (24.6%)** and 251 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
