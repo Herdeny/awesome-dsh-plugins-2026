@@ -8,10 +8,10 @@
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-13](https://img.shields.io/badge/last--updated-2026--12--13-brightgreen.svg)
-![Projects: 365](https://img.shields.io/badge/projects-365-orange.svg)
+![Projects: 366](https://img.shields.io/badge/projects-366-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **365 个项目**：主目录 334 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **366 个项目**：主目录 335 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -342,6 +342,7 @@
 - [Herdeny/dsh-quickfind](https://github.com/Herdeny/dsh-quickfind) - 本地聊天历史搜索：会话内定位、全局标题与正文、拼音全拼与首字母、错字容错和离线 BGE 语义搜索；支持 macOS/Windows 桌面端及 Linux 本地 DSH Web，无需额外 API Key (⭐1) · `插件`
 - [HongMing-Huang/dsh-file-upload](https://github.com/HongMing-Huang/dsh-file-upload) - 文件消息插件：Claude 风格拖拽/回形针上传、内容嗅探、MarkItDown 文档转 Markdown（含 JS 兜底）、文本内联与 read_document 工具 (⭐24) · `插件`
 - [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) - 通过会话标题栏按钮或源码附带 CLI 将本地对话导出为 Markdown，默认不含思考和工具记录；支持保存对话框及下载回退，需 Node 22.15+，兼容 DSH 0.2.0-rc.2 至 0.2.2-rc.5，从 Git 仓库安装 (⭐0) · `插件`
+- [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) - 在 Harness Desktop 引用侧聊消息、追溯分支来源并跟踪跨会话投递和回信 (⭐0) · `插件`
 - [lsz-asd/dsh-plugin-session-delete](https://github.com/lsz-asd/dsh-plugin-session-delete) - 从 UI 删除 DSH 会话：头部危险按钮 + 侧栏会话菜单项，风险确认对话框、先停止运行中的 Agent、列表原地刷新 (⭐31) · `插件`
 - [MichengAI/dsh-btw](https://github.com/MichengAI/dsh-btw) - 在 DSH Web 和兼容桌面端用 /btw 或划词基于当前会话提问，答案默认留在独立气泡；可配置工具白名单，复用会话模型（可能产生调用费用），npm 安装，核对 v1.4.5 (⭐74) · `插件`
 - [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) - 导入 14+ 外部 Agent 聊天记录（Claude Code、Codex、ChatGPT、Cursor、Gemini、DSH 等）为可续聊会话 (⭐268) · `插件`
@@ -544,7 +545,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 334 个项目中，**82 个有历史评分记录（24.6%）**，252 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 335 个项目中，**82 个有历史评分记录（24.5%）**，253 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
