@@ -404,5 +404,12 @@
     "commit": "3d944b58d5e3b2be5ad13c179dc4884ef0daa0b6",
     "zh": "控制音乐播放并显示悬浮同步歌词",
     "en": "Control music playback and show floating synced lyrics"
+  },
+  {
+    "repo": "joesl3epy-cloud/dsh-hide-time",
+    "added_on": "2026-12-13",
+    "commit": "28e20e5d1b68cf17aa69e973f6aada12c7ec04f2",
+    "zh": "隐藏会话侧栏的相对时间，保留标题",
+    "en": "Hide relative session timestamps without hiding titles"
   }
 ]
