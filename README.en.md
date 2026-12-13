@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-11](https://img.shields.io/badge/last--updated-2026--12--11-brightgreen.svg)
-![Projects: 364](https://img.shields.io/badge/projects-364-orange.svg)
+![Last updated: 2026-12-13](https://img.shields.io/badge/last--updated-2026--12--13-brightgreen.svg)
+![Projects: 365](https://img.shields.io/badge/projects-365-orange.svg)
 
 <!-- catalog-summary:start -->
-**364 projects**: 333 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**365 projects**: 334 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -254,6 +254,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [ggbond2424648901/deep-whale-day-night-theme](https://github.com/ggbond2424648901/deep-whale-day-night-theme) - Complete Deep Whale day/night theme UI pack with whale visuals (⭐107) 🛡️QC:66 🟡 · `Theme`
 - [HeiGeAi/deepseek-harness-skin](https://github.com/HeiGeAi/deepseek-harness-skin) - DeepSeek Harness skin system: 21 built-in skins plus a custom skin generated from a single image; data-driven, contrast-preserving, readability validated at build time (⭐51) · `Theme`
 - [Izunamori/dsh-oled-theme](https://github.com/Izunamori/dsh-oled-theme) - Use pure-black chat and sidebar surfaces in dark mode while leaving light mode unchanged. Enabling saves the dark preference; Light/System remain selectable. Install from a local link; gated to DSH 0.2.2-rc.1 (⭐0) · `Theme`
+- [joesl3epy-cloud/dsh-hide-time](https://github.com/joesl3epy-cloud/dsh-hide-time) - Hide relative timestamps in the macOS DSH Desktop session sidebar without hiding titles; install as a local dependency (⭐0) · `Plugin`
 - [kingao294/dsh-skin](https://github.com/kingao294/dsh-skin) - Skin switcher + custom wallpaper (⭐19) 🛡️QC:64 🟡 · `Theme`
 - [LAN-TINA-WS/dsh-gui-customization](https://github.com/LAN-TINA-WS/dsh-gui-customization) - GUI workshop: theme colors, custom/video backgrounds, adjustable ambient light; bilingual (⭐17) 🛡️QC:33 🟠 · `Theme`
 - [LaplaceYoung/dsh-qq2006](https://github.com/LaplaceYoung/dsh-qq2006) - Retro QQ2006 skin: registers qq2006 theme, mirrors body[data-ds-skin], full assets and global skin table (⭐27) 🛡️QC:67 🟡 · `Theme`
@@ -543,7 +544,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 333 main-catalog projects, **82 have historical scores (24.6%)** and 251 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 334 main-catalog projects, **82 have historical scores (24.6%)** and 252 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
