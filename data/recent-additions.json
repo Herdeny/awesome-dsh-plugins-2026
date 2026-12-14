@@ -411,5 +411,12 @@
     "commit": "28e20e5d1b68cf17aa69e973f6aada12c7ec04f2",
     "zh": "隐藏会话侧栏的相对时间，保留标题",
     "en": "Hide relative session timestamps without hiding titles"
+  },
+  {
+    "repo": "leliu/dsh-sidechat-plus",
+    "added_on": "2026-12-14",
+    "commit": "089c780845149bfc1ee3ced3274f2c97ef5006f0",
+    "zh": "引用侧聊消息、追溯分支并跟踪跨会话回信",
+    "en": "Quote side chats, trace branches and track replies across sessions"
   }
 ]

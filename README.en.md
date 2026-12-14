@@ -7,7 +7,7 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-13](https://img.shields.io/badge/last--updated-2026--12--13-brightgreen.svg)
+![Last updated: 2026-12-14](https://img.shields.io/badge/last--updated-2026--12--14-brightgreen.svg)
 ![Projects: 366](https://img.shields.io/badge/projects-366-orange.svg)
 
 <!-- catalog-summary:start -->
@@ -37,12 +37,12 @@ The latest six additions. Dates link to catalog inclusion commits; this order is
 <!-- recent-additions:start -->
 | Added | Project | Purpose |
 | --- | --- | --- |
+| [2026-12-14](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/089c780845149bfc1ee3ced3274f2c97ef5006f0) | [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) | Quote side chats, trace branches and track replies across sessions |
 | [2026-12-13](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/28e20e5d1b68cf17aa69e973f6aada12c7ec04f2) | [joesl3epy-cloud/dsh-hide-time](https://github.com/joesl3epy-cloud/dsh-hide-time) | Hide relative session timestamps without hiding titles |
 | [2026-12-11](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/3d944b58d5e3b2be5ad13c179dc4884ef0daa0b6) | [yanxuanm/dsh-mini-music-bar](https://github.com/yanxuanm/dsh-mini-music-bar) | Control music playback and show floating synced lyrics |
 | [2026-12-07](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/8b66a4247915bf179930557b36e74286cf34b785) | [MichengAI/dsh-btw](https://github.com/MichengAI/dsh-btw) | Ask side questions without interrupting the main task |
 | [2026-12-06](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/b265302f8509885293302761e18b30299384a843) | [souvc/dsh-privacy](https://github.com/souvc/dsh-privacy) | Mask workspace names, paths and plugin names before screenshots |
 | [2026-12-05](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/c98150cc4d67a79dc224cf1f9991faef059fdc07) | [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) | Call a paired phone and return a transcript |
-| [2026-12-05](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/573688b34d2562cfa98909f4a53fe6cb9fcdb61a) | [hldz-top/dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver) | Resume long-form fiction and export an interactive archive |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>
@@ -342,7 +342,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [Herdeny/dsh-quickfind](https://github.com/Herdeny/dsh-quickfind) - Local chat history search: in-chat Find, global title and message search, full-pinyin and initials, typo tolerance, and offline BGE semantic search. Supports macOS/Windows desktop and local DSH Web on Linux; no extra API key (⭐1) · `Plugin`
 - [HongMing-Huang/dsh-file-upload](https://github.com/HongMing-Huang/dsh-file-upload) - File-message plugin: Claude-style drag-and-drop / paperclip upload, content sniffing, MarkItDown document-to-Markdown conversion with a JS fallback, text inlining and a read_document tool (⭐24) · `Plugin`
 - [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) - Export local conversations to Markdown through a session-header button or the source checkout CLI, omitting reasoning and tools by default. Save-dialog and download fallback; requires Node 22.15+, supports DSH 0.2.0-rc.2 through 0.2.2-rc.5, and installs from Git (⭐0) · `Plugin`
-- [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) - Quote side chats, trace a branch back to its source and track deliveries and replies across Harness Desktop sessions (⭐0) · `Plugin`
+- [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) - Quote side chats, trace branches to their source, and track cross-session deliveries and replies. Author-tested on macOS Desktop 0.3.0-rc.1; configured model charges may apply (⭐0) · `Plugin`
 - [lsz-asd/dsh-plugin-session-delete](https://github.com/lsz-asd/dsh-plugin-session-delete) - Delete DeepSeek Harness sessions from the UI: header danger button + sidebar session-row menu, risk-consent dialog, stops running agents first, in-place list refresh (⭐31) · `Plugin`
 - [MichengAI/dsh-btw](https://github.com/MichengAI/dsh-btw) - Ask a side question from the current session via /btw or text selection in DSH Web and compatible desktop hosts. Answers stay in a separate bubble by default; an optional tool allowlist is configurable. Uses the session model (provider charges may apply); npm, v1.4.5 (⭐74) · `Plugin`
 - [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) - Import chat histories from 14+ external agents (Claude Code, Codex, ChatGPT, Cursor, Gemini, DSH and more) as resumable sessions (⭐268) · `Plugin`
