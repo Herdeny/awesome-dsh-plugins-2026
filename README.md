@@ -37,12 +37,12 @@
 <!-- recent-additions:start -->
 | 收录日期 | 项目 | 用途 |
 | --- | --- | --- |
+| [2026-12-15](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/0fc2ea6afc4128639c8e88134fa6eaae9ee52a86) | [Testiphi/dsh-stage-prose](https://github.com/Testiphi/dsh-stage-prose) | 长任务静默时播报进度，完成后折叠 |
 | [2026-12-14](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/089c780845149bfc1ee3ced3274f2c97ef5006f0) | [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) | 引用侧聊消息、追溯分支并跟踪跨会话回信 |
 | [2026-12-13](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/28e20e5d1b68cf17aa69e973f6aada12c7ec04f2) | [joesl3epy-cloud/dsh-hide-time](https://github.com/joesl3epy-cloud/dsh-hide-time) | 隐藏会话侧栏的相对时间，保留标题 |
 | [2026-12-11](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/3d944b58d5e3b2be5ad13c179dc4884ef0daa0b6) | [yanxuanm/dsh-mini-music-bar](https://github.com/yanxuanm/dsh-mini-music-bar) | 控制音乐播放并显示悬浮同步歌词 |
 | [2026-12-07](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/8b66a4247915bf179930557b36e74286cf34b785) | [MichengAI/dsh-btw](https://github.com/MichengAI/dsh-btw) | 在独立气泡旁问，不打断主任务 |
 | [2026-12-06](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/b265302f8509885293302761e18b30299384a843) | [souvc/dsh-privacy](https://github.com/souvc/dsh-privacy) | 截图前遮挡工作区名称、路径和插件名 |
-| [2026-12-05](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/c98150cc4d67a79dc224cf1f9991faef059fdc07) | [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) | 拨打配对手机并将口头回答转为文字 |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>

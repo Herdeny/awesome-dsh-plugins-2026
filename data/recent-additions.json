@@ -418,5 +418,12 @@
     "commit": "089c780845149bfc1ee3ced3274f2c97ef5006f0",
     "zh": "引用侧聊消息、追溯分支并跟踪跨会话回信",
     "en": "Quote side chats, trace branches and track replies across sessions"
+  },
+  {
+    "repo": "Testiphi/dsh-stage-prose",
+    "added_on": "2026-12-15",
+    "commit": "0fc2ea6afc4128639c8e88134fa6eaae9ee52a86",
+    "zh": "长任务静默时播报进度，完成后折叠",
+    "en": "Show progress during long silent runs and fold it on completion"
   }
 ]
