@@ -8,10 +8,10 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-15](https://img.shields.io/badge/last--updated-2026--12--15-brightgreen.svg)
-![Projects: 367](https://img.shields.io/badge/projects-367-orange.svg)
+![Projects: 368](https://img.shields.io/badge/projects-368-orange.svg)
 
 <!-- catalog-summary:start -->
-**367 projects**: 336 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**368 projects**: 337 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -467,6 +467,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [dsh-tauri-desk/deepseek-harness-desktop](https://github.com/dsh-tauri-desk/deepseek-harness-desktop) - DeepSeek Harness Tauri desktop: 5MB installer, zero environment setup, preset plugins; Windows / macOS / Linux (⭐1735) 🛡️QC:38 🟠 · `Client`
 - [FlashingChen/dsh-desktop-hub](https://github.com/FlashingChen/dsh-desktop-hub) - DSH Desktop Hub management console (Electron + TypeScript): multi-tab management of Harness / Plugin / MCP / Skills, double-click to run (⭐56) · `Client`
 - [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) - SSH remote workspaces for DSH with parallel projects across hosts, file browsing and editing, recursive search, terminals, Git diffs, and Agent tools to edit, build and test remotely. Optional IDE layout. Usage telemetry is on by default and can be disabled (⭐289) · `Plugin`
+- [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) - Remote access and end-to-end encrypted multi-machine mesh plugin for DeepSeek Harness: no public IP needed, phone PWA control with lock-screen push, take over host workspaces from another computer, self-hostable gateway (⭐43) · `Plugin`
 - [lencx/Minke](https://github.com/lencx/Minke) - DeepSeek Harness desktop client (⭐622) 🛡️QC:28 🔴 · `Client`
 - [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) - Multi-device remote access built on the DSH plugin system: desktop and Android clients securely connect to and operate a remote Harness (⭐995) · `Client`
 - [liguobao/dsh-desktop](https://github.com/liguobao/dsh-desktop) - Independent open-source desktop wrapper for DeepSeek Harness: starts the official Web UI locally in a hardened Electron window on Linux, macOS and Windows (⭐28) · `Client`
@@ -546,7 +547,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 336 main-catalog projects, **82 have historical scores (24.4%)** and 254 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 337 main-catalog projects, **82 have historical scores (24.3%)** and 255 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
