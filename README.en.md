@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-14](https://img.shields.io/badge/last--updated-2026--12--14-brightgreen.svg)
-![Projects: 366](https://img.shields.io/badge/projects-366-orange.svg)
+![Last updated: 2026-12-15](https://img.shields.io/badge/last--updated-2026--12--15-brightgreen.svg)
+![Projects: 367](https://img.shields.io/badge/projects-367-orange.svg)
 
 <!-- catalog-summary:start -->
-**366 projects**: 335 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**367 projects**: 336 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -348,6 +348,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) - Import chat histories from 14+ external agents (Claude Code, Codex, ChatGPT, Cursor, Gemini, DSH and more) as resumable sessions (⭐268) · `Plugin`
 - [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) - Call or message your paired phone and return transcribed replies to the session; requires the paid /call-me mobile app and hosted service. Git install (v0.1.4 reviewed) (⭐8) · `Plugin`
 - [taxueseek/dsh-files](https://github.com/taxueseek/dsh-files) - Dual-face file plugin: session-isolated uploads with colorful composer cards + read_document tool (text/PDF/DOCX/XLSX with content sniffing and LRU cache); native image passthrough for vision models (⭐33) · `Plugin`
+- [Testiphi/dsh-stage-prose](https://github.com/Testiphi/dsh-stage-prose) - Prompt the model for progress during long silent runs and fold updates on completion; npm install, author-tested on Web 0.3.0-rc.2, uses the current model (⭐0) · `Plugin`
 - [THEWOLFWALKER/dsh-notifier](https://github.com/THEWOLFWALKER/dsh-notifier) - Unified notification push for DeepSeek Harness: one minimal notify() API with 8 channel adapters (Telegram/DingTalk/Feishu/WeChat/Bark/webhook...), auto and manual triggers (⭐88) · `Plugin`
 - [Totoro-qaq/dsh-plugin-bridge](https://github.com/Totoro-qaq/dsh-plugin-bridge) - Previewable cross-preset session migration: fixed-schema handoffs preserve state, source-model intent and unresolved images (⭐163) · `Plugin`
 - [Walvez/dsh-codex-sync](https://github.com/Walvez/dsh-codex-sync) - Two-way bridge between OpenAI Codex and DSH: bidirectional chat sync, live Skills mount and auto MCP mirroring (⭐25) · `Mixed`
@@ -545,7 +546,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 335 main-catalog projects, **82 have historical scores (24.5%)** and 253 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 336 main-catalog projects, **82 have historical scores (24.4%)** and 254 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

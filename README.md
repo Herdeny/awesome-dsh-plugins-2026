@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-14](https://img.shields.io/badge/last--updated-2026--12--14-brightgreen.svg)
-![Projects: 366](https://img.shields.io/badge/projects-366-orange.svg)
+![Last updated: 2026-12-15](https://img.shields.io/badge/last--updated-2026--12--15-brightgreen.svg)
+![Projects: 367](https://img.shields.io/badge/projects-367-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **366 个项目**：主目录 335 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **367 个项目**：主目录 336 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -348,6 +348,7 @@
 - [Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) - 导入 14+ 外部 Agent 聊天记录（Claude Code、Codex、ChatGPT、Cursor、Gemini、DSH 等）为可续聊会话 (⭐268) · `插件`
 - [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) - 向已配对手机打电话或发消息，口头回答转写后回到会话；需付费 /call-me 手机应用和托管服务，从 Git 安装（核对 v0.1.4） (⭐8) · `插件`
 - [taxueseek/dsh-files](https://github.com/taxueseek/dsh-files) - 双面文件插件：会话隔离的文件上传（彩色 composer 卡片）+ read_document 工具（文本/PDF/DOCX/XLSX，内容嗅探与 LRU 缓存），原生图片直传视觉模型 (⭐33) · `插件`
+- [Testiphi/dsh-stage-prose](https://github.com/Testiphi/dsh-stage-prose) - 长任务在连续静默步骤后提示模型播报进度，完成后自动折叠；npm 安装，上游验证 Web 0.3.0-rc.2，复用当前模型 (⭐0) · `插件`
 - [THEWOLFWALKER/dsh-notifier](https://github.com/THEWOLFWALKER/dsh-notifier) - 统一通知推送插件：一个 notify() API，8 个渠道适配器（Telegram/钉钉/飞书/微信推送/Bark/Webhook 等），自动与手动双触发 (⭐88) · `插件`
 - [Totoro-qaq/dsh-plugin-bridge](https://github.com/Totoro-qaq/dsh-plugin-bridge) - 跨预设会话迁移插件：固定结构交接保留状态、源模型意图与未解决图像，迁移前可预览 (⭐163) · `插件`
 - [Walvez/dsh-codex-sync](https://github.com/Walvez/dsh-codex-sync) - OpenAI Codex 与 DSH 的双向桥接：聊天双向同步、Skills 实时挂载与 MCP 自动镜像 (⭐25) · `复合项目`
@@ -545,7 +546,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 335 个项目中，**82 个有历史评分记录（24.5%）**，253 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 336 个项目中，**82 个有历史评分记录（24.4%）**，254 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
