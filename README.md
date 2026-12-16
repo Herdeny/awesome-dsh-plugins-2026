@@ -8,10 +8,10 @@
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-16](https://img.shields.io/badge/last--updated-2026--12--16-brightgreen.svg)
-![Projects: 367](https://img.shields.io/badge/projects-367-orange.svg)
+![Projects: 368](https://img.shields.io/badge/projects-368-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **367 个项目**：主目录 336 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **368 个项目**：主目录 337 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -188,6 +188,7 @@
 
 - [01Virex/dsh-status-rotator](https://github.com/01Virex/dsh-status-rotator) - 把 DSH Web 状态行换成 1063 条梗：打字机 + 炫彩渐变 + 弹幕 + 12 个主题词库包，设置页可视化编辑 (⭐77) 🛡️QC:78 🟢 · `插件`
 - [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) - Agent 项目工作台：侧边栏应用抽屉 + 可停靠分屏工作区 + 实时监控所有项目的控制室 (⭐512) · `插件`
+- [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) - 在对话中搜索互动作品，在 DSH 侧边栏试玩并起草带原作署名的改编提示词 (⭐1) · `插件`
 - [buhuikongpan/dsh-pluginmanager](https://github.com/buhuikongpan/dsh-pluginmanager) - 面向 DSH 的分层插件管理器 (⭐9) 🛡️QC:61 🟡 · `插件`
 - [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) - 官方公众号收录的 Claude Code 风 TUI 补位插件：鲸鱼顶栏/实时状态/流式思考/双击 Esc 回滚，npm 一键安装 (⭐6267) 🛡️QC:33 🟠 · `插件`
 - [ccch1mneyyy/working-activity](https://github.com/ccch1mneyyy/working-activity) - 为 pi CLI 与 DSH 打造的生动工作行（statusline）扩展 (⭐653) 🛡️QC:28 🔴 · `插件`
@@ -546,7 +547,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 336 个项目中，**82 个有历史评分记录（24.4%）**，254 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 337 个项目中，**82 个有历史评分记录（24.3%）**，255 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
