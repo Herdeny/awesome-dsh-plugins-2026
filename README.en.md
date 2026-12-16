@@ -7,7 +7,7 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-15](https://img.shields.io/badge/last--updated-2026--12--15-brightgreen.svg)
+![Last updated: 2026-12-16](https://img.shields.io/badge/last--updated-2026--12--16-brightgreen.svg)
 ![Projects: 367](https://img.shields.io/badge/projects-367-orange.svg)
 
 <!-- catalog-summary:start -->
@@ -304,7 +304,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 
 - [herdeny/dsh-qc](https://github.com/herdeny/dsh-qc) - DSH plugin quality checker CLI with static analysis and dynamic validation (⭐2) · `Tool`
 - [liangdabiao/dsh-plugin-developer-skill](https://github.com/liangdabiao/dsh-plugin-developer-skill) - Plugin-development Skill that walks an agent from zero to building, installing and testing DSH plugins, with a web-verified weather plugin as a full reference example (⭐23) · `Mixed`
-- [lijiaqi-AI-Product-Manager/dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - Compare 2–6 answers, files, or runnable pages side by side in the main DSH Desktop or Web conversation. Choose blind or compare openly, then review project changes before applying them. Uses configured models, which may incur fees. [Gallery and demo (includes sample records)](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/blob/main/docs/storefront-gallery.md) (⭐580) · `Plugin`
+- [lijiaqi-AI-Product-Manager/dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) - Compare 2–6 answers, files, or runnable pages side by side in the main DSH Desktop or Web conversation. Choose blind or compare openly, then review project changes before applying them. Uses configured models, which may incur fees. [Gallery and demo (includes sample records)](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/blob/v4.0.0/docs/storefront-gallery.md) (⭐581) · `Plugin`
 - [lijiaqi-AI-Product-Manager/dsh-bug-gps](https://github.com/lijiaqi-AI-Product-Manager/dsh-bug-gps) - Records browser bugs, freezes expected results, and verifies fixes against the original code. DSH 0.2.1-rc.5 headless/web on Windows (⭐1) · `Plugin`
 - [oil-oil/build-deepseek-harness-plugin](https://github.com/oil-oil/build-deepseek-harness-plugin) - Agent skill for building installed DeepSeek Harness plugins (slots, Typert remotes, credentials) (⭐39) · `Skill`
 - [omdsh-dev/dsh-plugin-skills](https://github.com/omdsh-dev/dsh-plugin-skills) - Agent skills for building and testing DSH plugins (⭐12) 🛡️QC:17 🔴 · `Skill`
