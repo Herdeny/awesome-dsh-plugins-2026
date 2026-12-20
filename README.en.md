@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-16](https://img.shields.io/badge/last--updated-2026--12--16-brightgreen.svg)
-![Projects: 368](https://img.shields.io/badge/projects-368-orange.svg)
+![Last updated: 2026-12-20](https://img.shields.io/badge/last--updated-2026--12--20-brightgreen.svg)
+![Projects: 369](https://img.shields.io/badge/projects-369-orange.svg)
 
 <!-- catalog-summary:start -->
-**368 projects**: 337 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**369 projects**: 338 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -188,6 +188,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 
 - [01Virex/dsh-status-rotator](https://github.com/01Virex/dsh-status-rotator) - Rotates the DSH Web status line through 1063 meme phrases: typewriter, rainbow gradient, danmaku, 12 theme packs, all editable from the settings page (⭐77) 🛡️QC:78 🟢 · `Plugin`
 - [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) - Agent-project workbench for DeepSeek Harness: sidebar app drawer, dockable split workspace and a live control room watching every project (⭐512) · `Plugin`
+- [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) - Find interactive projects in chat, try them in the DSH sidebar and draft a variation with credit to the original creator (⭐1) · `Plugin`
 - [buhuikongpan/dsh-pluginmanager](https://github.com/buhuikongpan/dsh-pluginmanager) - Layered plugin manager for DSH (⭐9) 🛡️QC:61 🟡 · `Plugin`
 - [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) - Claude Code-style TUI companion plugin featured by DSH official: whale bar, live status, streaming thoughts, double-Esc rollback; one-click npm install (⭐6267) 🛡️QC:33 🟠 · `Plugin`
 - [ccch1mneyyy/working-activity](https://github.com/ccch1mneyyy/working-activity) - Lively working-line (statusline) extension for pi CLI and DSH (⭐653) 🛡️QC:28 🔴 · `Plugin`
@@ -547,7 +548,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 337 main-catalog projects, **82 have historical scores (24.3%)** and 255 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 338 main-catalog projects, **82 have historical scores (24.3%)** and 256 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
