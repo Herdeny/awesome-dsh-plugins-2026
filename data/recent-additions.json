@@ -425,5 +425,19 @@
     "commit": "0fc2ea6afc4128639c8e88134fa6eaae9ee52a86",
     "zh": "长任务静默时播报进度，完成后折叠",
     "en": "Show progress during long silent runs and fold it on completion"
+  },
+  {
+    "repo": "KyoMio/dsh-zen-remote",
+    "added_on": "2026-12-20",
+    "commit": "8f5103413de89f33c0a6e0f2fb9b2223821515fd",
+    "zh": "远程访问 DSH 会话，支持 Web/PWA 与桌面配对",
+    "en": "Access DSH sessions remotely through Web/PWA or desktop pairing"
+  },
+  {
+    "repo": "beacon-ai-labs/dsh-explore",
+    "added_on": "2026-12-20",
+    "commit": "09966c9ef941f3e21daa69f3be79541b4ac06316",
+    "zh": "在 DSH 侧栏试玩互动作品并起草带署名的改编提示词",
+    "en": "Try interactive projects and draft credited remix prompts in DSH"
   }
 ]
