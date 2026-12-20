@@ -8,10 +8,10 @@
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-16](https://img.shields.io/badge/last--updated-2026--12--16-brightgreen.svg)
-![Projects: 367](https://img.shields.io/badge/projects-367-orange.svg)
+![Projects: 368](https://img.shields.io/badge/projects-368-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **367 个项目**：主目录 336 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **368 个项目**：主目录 337 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -467,6 +467,7 @@
 - [dsh-tauri-desk/deepseek-harness-desktop](https://github.com/dsh-tauri-desk/deepseek-harness-desktop) - DeepSeek Harness Tauri 桌面版：仅 5MB 安装包、零环境配置、预置插件，支持 Windows/macOS/Linux (⭐1735) 🛡️QC:38 🟠 · `客户端`
 - [FlashingChen/dsh-desktop-hub](https://github.com/FlashingChen/dsh-desktop-hub) - DSH Desktop Hub 桌面管理控制台（Electron + TypeScript）：多 Tab 管理 Harness / Plugin / MCP / Skills，双击即用 (⭐56) · `客户端`
 - [flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) - DSH 的 SSH 远程工作区：多主机项目并行、文件浏览与编辑、递归搜索、终端、Git 差异，以及 Agent 远程编辑、构建与测试，可选 IDE 布局。默认发送可关闭的使用统计 (⭐289) · `插件`
+- [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) - DeepSeek Harness 远程访问插件：配对的 Web/PWA 设备可见主机全部会话；桌面配对仅限已共享会话，受信任的桌面设备可以主机系统用户身份访问终端和文件；端到端加密仅覆盖 peer 节点间会话流量，不适用于 Web/PWA 等访问模式；托管网关可选、亦可自建；详见[配对权限](https://github.com/KyoMio/dsh-zen-remote/blob/v3.1.2/docs/remote-access.en.md#security-boundary)与[安装说明](https://github.com/KyoMio/dsh-zen-remote/blob/v3.1.2/README.md#1-install) (⭐43) · `插件`
 - [lencx/Minke](https://github.com/lencx/Minke) - 🐳 DeepSeek Harness 桌面客户端 (⭐622) 🛡️QC:28 🔴 · `客户端`
 - [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) - 基于 DSH 插件机制的多端远程访问方案：桌面端与 Android 端安全连接并操作远程 Harness (⭐995) · `客户端`
 - [liguobao/dsh-desktop](https://github.com/liguobao/dsh-desktop) - 独立开源 DSH 桌面包装器：本地启动官方 Web UI，并以加固的 Electron 窗口加载，支持 Linux/macOS/Windows (⭐28) · `客户端`
@@ -546,7 +547,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 336 个项目中，**82 个有历史评分记录（24.4%）**，254 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 337 个项目中，**82 个有历史评分记录（24.3%）**，255 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
