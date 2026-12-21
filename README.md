@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-20](https://img.shields.io/badge/last--updated-2026--12--20-brightgreen.svg)
-![Projects: 369](https://img.shields.io/badge/projects-369-orange.svg)
+![Last updated: 2026-12-21](https://img.shields.io/badge/last--updated-2026--12--21-brightgreen.svg)
+![Projects: 370](https://img.shields.io/badge/projects-370-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **369 个项目**：主目录 338 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **370 个项目**：主目录 339 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -266,6 +266,7 @@
 - [RevolutionLA/dsh-dream-skin](https://github.com/RevolutionLA/dsh-dream-skin) - 换肤/壁纸/主题包插件：8 套 Mirage 主题、每用户强调色、主题包导入导出与收藏 (⭐296) 🛡️QC:67 🟡 · `主题`
 - [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) - 适用于 DeepSeek Harness 的鲸鱼娘系列皮肤 (⭐1944) 🛡️QC:25 🔴 · `主题`
 - [suzike/freestyle-dsh-theme](https://github.com/suzike/freestyle-dsh-theme) - OKLCH 主题提案 + 主题设计器，跨重启持久化 (⭐12) 🛡️QC:59 🟡 · `主题`
+- [TheStreamCode/deepseek-harness-theme-abyssal-whale](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) - 静态像素鲸主题，随 DSH 外观设置切换 OLED 纯黑或暖纸浅色；当前 npm 包面向 DSH 0.3.0-rc.4 (⭐4) · `主题`
 - [Tommy00748/dsh-theme-cyberpunk2077](https://github.com/Tommy00748/dsh-theme-cyberpunk2077) - Cyberpunk 2077 / 夜之城主题：CRT 扫描线、Kiroshi 锁定、打字机特效 (⭐28) 🛡️QC:61 🟡 · `主题`
 - [webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme) - 莫兰迪配色主题：OKLCH 色板、多种配色变体与明暗模式切换 (⭐31) · `主题`
 - [WYH66666666/DSH-Transparent-UI-Plugin](https://github.com/WYH66666666/DSH-Transparent-UI-Plugin) - 高自由度玻璃质感主题：模糊度/磨砂度/背景自由调节，不改 DSH 源码 (⭐387) 🛡️QC:53 🟡 · `主题`
@@ -548,7 +549,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 338 个项目中，**82 个有历史评分记录（24.3%）**，256 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 339 个项目中，**82 个有历史评分记录（24.2%）**，257 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

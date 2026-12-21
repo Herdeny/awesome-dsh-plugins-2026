@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-20](https://img.shields.io/badge/last--updated-2026--12--20-brightgreen.svg)
-![Projects: 369](https://img.shields.io/badge/projects-369-orange.svg)
+![Last updated: 2026-12-21](https://img.shields.io/badge/last--updated-2026--12--21-brightgreen.svg)
+![Projects: 370](https://img.shields.io/badge/projects-370-orange.svg)
 
 <!-- catalog-summary:start -->
-**369 projects**: 338 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**370 projects**: 339 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -266,6 +266,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [RevolutionLA/dsh-dream-skin](https://github.com/RevolutionLA/dsh-dream-skin) - Skin/wallpaper/theme-pack plugin: 8 Mirage themes, per-user accent colors, theme pack import/export and favorites (⭐296) 🛡️QC:67 🟡 · `Theme`
 - [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) - Whale Girl skin series for DeepSeek Harness (⭐1944) 🛡️QC:25 🔴 · `Theme`
 - [suzike/freestyle-dsh-theme](https://github.com/suzike/freestyle-dsh-theme) - OKLCH theme proposal + theme designer, persisted across restarts (⭐12) 🛡️QC:59 🟡 · `Theme`
+- [TheStreamCode/deepseek-harness-theme-abyssal-whale](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) - Static pixel-art whale theme with OLED black and warm paper palettes that follow DSH Appearance; current npm package targets DSH 0.3.0-rc.4 (⭐4) · `Theme`
 - [Tommy00748/dsh-theme-cyberpunk2077](https://github.com/Tommy00748/dsh-theme-cyberpunk2077) - Cyberpunk 2077 / Night City theme for the DSH Web UI: CRT scanlines, Kiroshi lock-on, typewriter effects (⭐28) 🛡️QC:61 🟡 · `Theme`
 - [webkubor/dsh-bloom-theme](https://github.com/webkubor/dsh-bloom-theme) - Muted-color theme with OKLCH palettes, color variants and light/dark mode switching (⭐31) · `Theme`
 - [WYH66666666/DSH-Transparent-UI-Plugin](https://github.com/WYH66666666/DSH-Transparent-UI-Plugin) - Glassmorphism theme with freely adjustable blur, frost and background — no DSH source changes (⭐387) 🛡️QC:53 🟡 · `Theme`
@@ -548,7 +549,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 338 main-catalog projects, **82 have historical scores (24.3%)** and 256 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 339 main-catalog projects, **82 have historical scores (24.2%)** and 257 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
