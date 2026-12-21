@@ -37,12 +37,12 @@ The latest six additions. Dates link to catalog inclusion commits; this order is
 <!-- recent-additions:start -->
 | Added | Project | Purpose |
 | --- | --- | --- |
+| [2026-12-21](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/06f1f4b9628518449fe9e26f3c41eaa69711163c) | [TheStreamCode/deepseek-harness-theme-abyssal-whale](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) | Switch pixel-art whale palettes with DSH Appearance |
 | [2026-12-20](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/8f5103413de89f33c0a6e0f2fb9b2223821515fd) | [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) | Access DSH sessions remotely through Web/PWA or desktop pairing |
 | [2026-12-20](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/09966c9ef941f3e21daa69f3be79541b4ac06316) | [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | Try interactive projects and draft credited remix prompts in DSH |
 | [2026-12-15](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/0fc2ea6afc4128639c8e88134fa6eaae9ee52a86) | [Testiphi/dsh-stage-prose](https://github.com/Testiphi/dsh-stage-prose) | Show progress during long silent runs and fold it on completion |
 | [2026-12-14](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/089c780845149bfc1ee3ced3274f2c97ef5006f0) | [leliu/dsh-sidechat-plus](https://github.com/leliu/dsh-sidechat-plus) | Quote side chats, trace branches and track replies across sessions |
 | [2026-12-13](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/28e20e5d1b68cf17aa69e973f6aada12c7ec04f2) | [joesl3epy-cloud/dsh-hide-time](https://github.com/joesl3epy-cloud/dsh-hide-time) | Hide relative session timestamps without hiding titles |
-| [2026-12-11](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/3d944b58d5e3b2be5ad13c179dc4884ef0daa0b6) | [yanxuanm/dsh-mini-music-bar](https://github.com/yanxuanm/dsh-mini-music-bar) | Control music playback and show floating synced lyrics |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>

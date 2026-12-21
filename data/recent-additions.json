@@ -439,5 +439,12 @@
     "commit": "09966c9ef941f3e21daa69f3be79541b4ac06316",
     "zh": "在 DSH 侧栏试玩互动作品并起草带署名的改编提示词",
     "en": "Try interactive projects and draft credited remix prompts in DSH"
+  },
+  {
+    "repo": "TheStreamCode/deepseek-harness-theme-abyssal-whale",
+    "added_on": "2026-12-21",
+    "commit": "06f1f4b9628518449fe9e26f3c41eaa69711163c",
+    "zh": "根据外观设置切换明暗像素鲸主题",
+    "en": "Switch pixel-art whale palettes with DSH Appearance"
   }
 ]
