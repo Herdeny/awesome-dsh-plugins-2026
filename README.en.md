@@ -8,10 +8,10 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-21](https://img.shields.io/badge/last--updated-2026--12--21-brightgreen.svg)
-![Projects: 370](https://img.shields.io/badge/projects-370-orange.svg)
+![Projects: 371](https://img.shields.io/badge/projects-371-orange.svg)
 
 <!-- catalog-summary:start -->
-**370 projects**: 339 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**371 projects**: 340 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -283,6 +283,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [amlyczz/dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) - Bridges Google Antigravity (agy CLI) models into DSH: multi-account pool, streaming chat/thinking/tool activity/usage, in-GUI Google OAuth login (⭐42) · `Plugin`
 - [Axiaohungry/dsh-llm-workbuddy](https://github.com/Axiaohungry/dsh-llm-workbuddy) - Use the WorkBuddy API as an LLM provider inside DeepSeek Harness (for when your company only provides WorkBuddy credits) (⭐28) · `Plugin`
 - [BeforeWave/dsh-with-chatgpt](https://github.com/BeforeWave/dsh-with-chatgpt) - Bring ChatGPT's reasoning to your local codebase: work directly, or delegate larger tasks to DSH (⭐47) · `Plugin`
+- [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - Multi-model OpenAI-compatible gateway provider (requires BullModel API key for inference) plus no-key live pricing and setup tools via GitHub install (⭐0) · `Plugin`
 - [ClapEcho233/dsh-cli-provider](https://github.com/ClapEcho233/dsh-cli-provider) - Plugs your locally logged-in Codex CLI and Claude Code into DSH: reuses subscription sessions with no API key, plus model discovery, reasoning-effort control and tool-call adaptation (⭐42) · `Plugin`
 - [ethan741205/dsh-strata-sync](https://github.com/ethan741205/dsh-strata-sync) - Preview and sync context size, output limits, and compaction budgets for the loaded Strata Server model in DSH Desktop, with a settings backup before applying changes. Requires a configured Strata Server (⭐2) · `Plugin`
 - [feibi-mochi/deepseek-harness-wallet](https://github.com/feibi-mochi/deepseek-harness-wallet) - Balance monitoring, per-session spend and token tracking (⭐65) 🛡️QC:58 🟡 · `Plugin`
@@ -549,7 +550,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 339 main-catalog projects, **82 have historical scores (24.2%)** and 257 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 340 main-catalog projects, **82 have historical scores (24.1%)** and 258 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
