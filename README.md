@@ -283,7 +283,7 @@
 - [amlyczz/dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) - Google Antigravity (agy CLI) 模型桥接插件：多账号智能池化、流式对话/思考/工具活动/用量，界面内 Google OAuth 登录 (⭐42) · `插件`
 - [Axiaohungry/dsh-llm-workbuddy](https://github.com/Axiaohungry/dsh-llm-workbuddy) - 在 DSH 中使用 WorkBuddy API 作为 LLM 提供商（当公司只提供 WorkBuddy 积分时的选择） (⭐28) · `插件`
 - [BeforeWave/dsh-with-chatgpt](https://github.com/BeforeWave/dsh-with-chatgpt) - 把 ChatGPT 的推理能力带到本地代码库：直接工作，或把大型任务委派给 DSH (⭐47) · `插件`
-- [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - 多模型聚合网关 Provider（调用模型需付费 BullModel API Key）及免 Key 实时比价与配置工具，支持 GitHub 安装 (⭐0) · `插件`
+- [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - 第三方 BullModel 网关 Provider（模型请求经 BullModel 转发，需已有余额的 BullModel API Key）及免 Key 公开比价与配置工具，支持 GitHub 安装 (⭐0) · `插件`
 - [ClapEcho233/dsh-cli-provider](https://github.com/ClapEcho233/dsh-cli-provider) - 把本机已登录的 Codex CLI 与 Claude Code 接入 DSH：复用订阅登录态、无需 API Key，支持模型发现、推理强度设置与工具调用适配 (⭐42) · `插件`
 - [ethan741205/dsh-strata-sync](https://github.com/ethan741205/dsh-strata-sync) - 在 DSH Desktop 中预览并同步 Strata Server 已加载模型的上下文、输出上限和压缩预算，应用前备份设置。需要已配置的 Strata Server (⭐2) · `插件`
 - [feibi-mochi/deepseek-harness-wallet](https://github.com/feibi-mochi/deepseek-harness-wallet) - 余额监控、会话级花费与 Token 追踪 (⭐65) 🛡️QC:58 🟡 · `插件`
