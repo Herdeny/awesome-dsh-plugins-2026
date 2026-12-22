@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-21](https://img.shields.io/badge/last--updated-2026--12--21-brightgreen.svg)
-![Projects: 370](https://img.shields.io/badge/projects-370-orange.svg)
+![Last updated: 2026-12-22](https://img.shields.io/badge/last--updated-2026--12--22-brightgreen.svg)
+![Projects: 371](https://img.shields.io/badge/projects-371-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **370 个项目**：主目录 339 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **371 个项目**：主目录 340 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -423,6 +423,7 @@
 - [FuRongJun-1999/dsh-memory](https://github.com/FuRongJun-1999/dsh-memory) - 白箱 AGI 架构探索：元认知、持续学习、世界模型、自我改进，零 LLM 白箱管线与可审计信任护栏 (⭐136) · `插件`
 - [mnemon-dev/mnemon](https://github.com/mnemon-dev/mnemon) - LLM 监督的持久记忆：图召回 + 跨会话知识，单二进制，兼容 DSH 与任意 Agent 运行时 (⭐530) 🛡️QC:38 🟠 · `工具`
 - [modusensus/dsh-mneme](https://github.com/modusensus/dsh-mneme) - 持久化、自动整合的记忆插件 (⭐85) 🛡️QC:17 🔴 · `插件`
+- [OakcoderX/solopup-memory](https://github.com/OakcoderX/solopup-memory) - DSH 跨会话项目文字记忆：现行约定、例外及原话来源，零第三方运行时依赖 (⭐3) · `插件`
 - [omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) - 跨 Agent、本地优先的持久记忆插件 (⭐341) 🛡️QC:59 🟡 · `插件`
 - [PerryLink/dsh-memento](https://github.com/PerryLink/dsh-memento) - 有界、分层、审批门控、可审计的跨会话记忆 (⭐97) 🛡️QC:70 🟢 · `插件`
 - [Phant0Meow/dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) - 跨会话记忆插件：七层 SQLite 记忆库（灵魂/用户/项目/事实/课程/话题/规则）+ BM25 检索 (⭐337) · `插件`
@@ -549,7 +550,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 339 个项目中，**82 个有历史评分记录（24.2%）**，257 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 340 个项目中，**82 个有历史评分记录（24.1%）**，258 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
