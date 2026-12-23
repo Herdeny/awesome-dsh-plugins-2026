@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-21](https://img.shields.io/badge/last--updated-2026--12--21-brightgreen.svg)
-![Projects: 371](https://img.shields.io/badge/projects-371-orange.svg)
+![Last updated: 2026-12-23](https://img.shields.io/badge/last--updated-2026--12--23-brightgreen.svg)
+![Projects: 372](https://img.shields.io/badge/projects-372-orange.svg)
 
 <!-- catalog-summary:start -->
-**371 projects**: 340 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**372 projects**: 341 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -424,6 +424,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [FuRongJun-1999/dsh-memory](https://github.com/FuRongJun-1999/dsh-memory) - White-box AGI architecture exploration: metacognition, continuous learning, world models, self-improvement — zero-LLM white-box pipeline with auditable trust guardrails (⭐136) · `Plugin`
 - [mnemon-dev/mnemon](https://github.com/mnemon-dev/mnemon) - LLM-supervised persistent memory: graph recall + cross-session knowledge in a single binary; works with DSH and any agent runtime (⭐530) 🛡️QC:38 🟠 · `Tool`
 - [modusensus/dsh-mneme](https://github.com/modusensus/dsh-mneme) - Persistent, self-consolidating memory plugin (⭐85) 🛡️QC:17 🔴 · `Plugin`
+- [OakcoderX/solopup-memory](https://github.com/OakcoderX/solopup-memory) - Cross-session DSH project text memory with current agreements, exceptions and source quotes; default automatic capture and idle review use the host model (may consume quota), with bounded auto-applied corrections; can be disabled (⭐3) · `Plugin`
 - [omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) - Cross-agent, local-first persistent memory plugin (⭐341) 🛡️QC:59 🟡 · `Plugin`
 - [PerryLink/dsh-memento](https://github.com/PerryLink/dsh-memento) - Bounded, layered, approval-gated, auditable cross-session memory (⭐97) 🛡️QC:70 🟢 · `Plugin`
 - [Phant0Meow/dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) - Cross-session memory plugin: seven-layer SQLite store (soul/user/project/fact/lesson/topic/rules) with BM25 retrieval (⭐337) · `Plugin`
@@ -550,7 +551,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 340 main-catalog projects, **82 have historical scores (24.1%)** and 258 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 341 main-catalog projects, **82 have historical scores (24.0%)** and 259 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
