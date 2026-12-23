@@ -446,5 +446,19 @@
     "commit": "06f1f4b9628518449fe9e26f3c41eaa69711163c",
     "zh": "根据外观设置切换明暗像素鲸主题",
     "en": "Switch pixel-art whale palettes with DSH Appearance"
+  },
+  {
+    "repo": "BullModel/dsh-plugin-bullmodel",
+    "added_on": "2026-12-23",
+    "commit": "6c4bbf00daaf1080bab78d6ff7f931a52b8567e2",
+    "zh": "接入 BullModel 第三方模型网关并查询公开价格",
+    "en": "Use BullModel gateway and compare public pricing"
+  },
+  {
+    "repo": "OakcoderX/solopup-memory",
+    "added_on": "2026-12-23",
+    "commit": "fa790d092e41c18d53d844d8423aeb3e62423148",
+    "zh": "跨会话保留项目约定及原话来源",
+    "en": "Keep project agreements and source quotes across sessions"
   }
 ]
