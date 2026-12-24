@@ -1,6 +1,6 @@
 # 历史 QC 记录 / Historical QC records
 
-这里保存 README 重排前已有的分数，共 82 项，不是一次新的评测。来源是 [2026-11-01 改版前的 README](https://github.com/Herdeny/awesome-dsh-plugins-2026/blob/adf02c1550df183f6dce7535d4047a960eb004e9/README.md)。该提交日期是记录来源日期，不是测试日期。
+这里保存 README 重排前已有的分数，共 82 项，不是一次新的评测。来源是 [2026-11-01 改版前的 README](https://github.com/Herdeny/awesome-dsh-plugins-2027/blob/adf02c1550df183f6dce7535d4047a960eb004e9/README.md)。该提交日期是记录来源日期，不是测试日期。
 
 These 82 scores were copied from the pre-redesign README, not measured again. The linked commit proves what the catalog recorded; its date is not a test date.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Idempotently sync QC color emoji + score distribution in awesome-dsh-2026 READMEs.
+"""Idempotently sync QC color emoji + score distribution in awesome-dsh-plugins-2027 READMEs.
 
 For every plugin line carrying a 🛡️QC:<score> mark, ensure the matching quality
 level emoji (🟢 70-100 / 🟡 50-69 / 🟠 30-49 / 🔴 0-29) appears right after the

@@ -23,7 +23,7 @@ def recent_table(text, records, lang):
     rows = ['| 收录日期 | 项目 | 用途 |' if lang == 'zh' else '| Added | Project | Purpose |','| --- | --- | --- |']
     for r in sorted(records,key=lambda r:r['added_on'],reverse=True)[:6]:
         e = by_repo[r['repo'].lower()]
-        url = 'https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/'+r['commit']
+        url = 'https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/'+r['commit']
         purpose = r['zh' if lang=='zh' else 'en']
         if any(c in purpose for c in ['|','\n']):
             raise ValueError('recent purpose must be plain table text')

@@ -1,11 +1,11 @@
-# Awesome DSH 2026
+# Awesome DSH Plugins 2027
 
 A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plugins, skills, clients and companion projects.
 
 **[中文](README.md)** · [Installation](#installation) · [Evaluation notes](#quality-notes) · [Suggest a project](CONTRIBUTING.md)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
+[![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-24](https://img.shields.io/badge/last--updated-2026--12--24-brightgreen.svg)
 ![Projects: 373](https://img.shields.io/badge/projects-373-orange.svg)
@@ -37,12 +37,12 @@ The latest six additions. Dates link to catalog inclusion commits; this order is
 <!-- recent-additions:start -->
 | Added | Project | Purpose |
 | --- | --- | --- |
-| [2026-12-24](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/00db38cf85e464d70e4fd819c0f75e077e1841e6) | [AleksRoyal/dsh-gigachat](https://github.com/AleksRoyal/dsh-gigachat) | Connect Cloud.ru and GigaChat model services |
-| [2026-12-23](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/6c4bbf00daaf1080bab78d6ff7f931a52b8567e2) | [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | Use BullModel gateway and compare public pricing |
-| [2026-12-23](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/fa790d092e41c18d53d844d8423aeb3e62423148) | [OakcoderX/solopup-memory](https://github.com/OakcoderX/solopup-memory) | Keep project agreements and source quotes across sessions |
-| [2026-12-21](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/06f1f4b9628518449fe9e26f3c41eaa69711163c) | [TheStreamCode/deepseek-harness-theme-abyssal-whale](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) | Switch pixel-art whale palettes with DSH Appearance |
-| [2026-12-20](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/8f5103413de89f33c0a6e0f2fb9b2223821515fd) | [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) | Access DSH sessions remotely through Web/PWA or desktop pairing |
-| [2026-12-20](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/09966c9ef941f3e21daa69f3be79541b4ac06316) | [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | Try interactive projects and draft credited remix prompts in DSH |
+| [2026-12-24](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/00db38cf85e464d70e4fd819c0f75e077e1841e6) | [AleksRoyal/dsh-gigachat](https://github.com/AleksRoyal/dsh-gigachat) | Connect Cloud.ru and GigaChat model services |
+| [2026-12-23](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/6c4bbf00daaf1080bab78d6ff7f931a52b8567e2) | [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | Use BullModel gateway and compare public pricing |
+| [2026-12-23](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/fa790d092e41c18d53d844d8423aeb3e62423148) | [OakcoderX/solopup-memory](https://github.com/OakcoderX/solopup-memory) | Keep project agreements and source quotes across sessions |
+| [2026-12-21](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/06f1f4b9628518449fe9e26f3c41eaa69711163c) | [TheStreamCode/deepseek-harness-theme-abyssal-whale](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) | Switch pixel-art whale palettes with DSH Appearance |
+| [2026-12-20](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/8f5103413de89f33c0a6e0f2fb9b2223821515fd) | [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) | Access DSH sessions remotely through Web/PWA or desktop pairing |
+| [2026-12-20](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/09966c9ef941f3e21daa69f3be79541b4ac06316) | [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | Try interactive projects and draft credited remix prompts in DSH |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>

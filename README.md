@@ -1,11 +1,11 @@
-# Awesome DSH 2026
+# Awesome DSH Plugins 2027
 
 按用途整理的 DeepSeek Harness（DSH）插件、Skills、客户端与配套项目目录，面向中文开发者持续维护。
 
 **[English](README.en.md)** · [如何安装](#installation) · [评测说明](#quality-notes) · [推荐项目](CONTRIBUTING.md)
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
+[![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Last updated: 2026-12-24](https://img.shields.io/badge/last--updated-2026--12--24-brightgreen.svg)
 ![Projects: 373](https://img.shields.io/badge/projects-373-orange.svg)
@@ -37,12 +37,12 @@
 <!-- recent-additions:start -->
 | 收录日期 | 项目 | 用途 |
 | --- | --- | --- |
-| [2026-12-24](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/00db38cf85e464d70e4fd819c0f75e077e1841e6) | [AleksRoyal/dsh-gigachat](https://github.com/AleksRoyal/dsh-gigachat) | 接入 Cloud.ru 与 GigaChat 模型服务 |
-| [2026-12-23](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/6c4bbf00daaf1080bab78d6ff7f931a52b8567e2) | [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | 接入 BullModel 第三方模型网关并查询公开价格 |
-| [2026-12-23](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/fa790d092e41c18d53d844d8423aeb3e62423148) | [OakcoderX/solopup-memory](https://github.com/OakcoderX/solopup-memory) | 跨会话保留项目约定及原话来源 |
-| [2026-12-21](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/06f1f4b9628518449fe9e26f3c41eaa69711163c) | [TheStreamCode/deepseek-harness-theme-abyssal-whale](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) | 根据外观设置切换明暗像素鲸主题 |
-| [2026-12-20](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/8f5103413de89f33c0a6e0f2fb9b2223821515fd) | [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) | 远程访问 DSH 会话，支持 Web/PWA 与桌面配对 |
-| [2026-12-20](https://github.com/Herdeny/awesome-dsh-plugins-2026/commit/09966c9ef941f3e21daa69f3be79541b4ac06316) | [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | 在 DSH 侧栏试玩互动作品并起草带署名的改编提示词 |
+| [2026-12-24](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/00db38cf85e464d70e4fd819c0f75e077e1841e6) | [AleksRoyal/dsh-gigachat](https://github.com/AleksRoyal/dsh-gigachat) | 接入 Cloud.ru 与 GigaChat 模型服务 |
+| [2026-12-23](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/6c4bbf00daaf1080bab78d6ff7f931a52b8567e2) | [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | 接入 BullModel 第三方模型网关并查询公开价格 |
+| [2026-12-23](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/fa790d092e41c18d53d844d8423aeb3e62423148) | [OakcoderX/solopup-memory](https://github.com/OakcoderX/solopup-memory) | 跨会话保留项目约定及原话来源 |
+| [2026-12-21](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/06f1f4b9628518449fe9e26f3c41eaa69711163c) | [TheStreamCode/deepseek-harness-theme-abyssal-whale](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) | 根据外观设置切换明暗像素鲸主题 |
+| [2026-12-20](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/8f5103413de89f33c0a6e0f2fb9b2223821515fd) | [KyoMio/dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) | 远程访问 DSH 会话，支持 Web/PWA 与桌面配对 |
+| [2026-12-20](https://github.com/Herdeny/awesome-dsh-plugins-2027/commit/09966c9ef941f3e21daa69f3be79541b4ac06316) | [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | 在 DSH 侧栏试玩互动作品并起草带署名的改编提示词 |
 <!-- recent-additions:end -->
 
 <a id="contents"></a>

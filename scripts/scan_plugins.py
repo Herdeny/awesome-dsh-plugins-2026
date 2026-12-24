@@ -61,7 +61,7 @@ def gh_json(url: str) -> dict:
     Uses GITHUB_TOKEN from the environment when present (5000 req/h instead of
     the anonymous 60 req/h, which otherwise rate-limits the audit step).
     """
-    headers = {"User-Agent": "awesome-dsh-2026-scanner"}
+    headers = {"User-Agent": "awesome-dsh-plugins-2027-scanner"}
     token = os.environ.get("GITHUB_TOKEN")
     if token:
         headers["Authorization"] = f"Bearer {token}"

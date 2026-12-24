@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Batch-run dsh-qc report on all plugins listed in awesome-dsh-2026 README.
+"""Batch-run dsh-qc report on all plugins listed in awesome-dsh-plugins-2027 README.
 
 For each plugin: download the repo tarball from codeload.github.com (through
 the Clash proxy — git smart-HTTP is unreliable through the proxy, HTTPS is
