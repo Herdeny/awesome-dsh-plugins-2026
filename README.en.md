@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-23](https://img.shields.io/badge/last--updated-2026--12--23-brightgreen.svg)
-![Projects: 372](https://img.shields.io/badge/projects-372-orange.svg)
+![Last updated: 2026-12-24](https://img.shields.io/badge/last--updated-2026--12--24-brightgreen.svg)
+![Projects: 373](https://img.shields.io/badge/projects-373-orange.svg)
 
 <!-- catalog-summary:start -->
-**372 projects**: 341 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**373 projects**: 342 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -280,6 +280,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 
 ## 💰 Models & quota
 
+- [AleksRoyal/dsh-gigachat](https://github.com/AleksRoyal/dsh-gigachat) - DSH model adapter for Cloud.ru Foundation Models and Sber GigaChat API with streaming, tool calls and model discovery; sends requests to the configured external provider, requires its API/authorization key, provider pricing applies, GigaChat may require an additional trusted CA (⭐0) · `Plugin`
 - [amlyczz/dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) - Bridges Google Antigravity (agy CLI) models into DSH: multi-account pool, streaming chat/thinking/tool activity/usage, in-GUI Google OAuth login (⭐42) · `Plugin`
 - [Axiaohungry/dsh-llm-workbuddy](https://github.com/Axiaohungry/dsh-llm-workbuddy) - Use the WorkBuddy API as an LLM provider inside DeepSeek Harness (for when your company only provides WorkBuddy credits) (⭐28) · `Plugin`
 - [BeforeWave/dsh-with-chatgpt](https://github.com/BeforeWave/dsh-with-chatgpt) - Bring ChatGPT's reasoning to your local codebase: work directly, or delegate larger tasks to DSH (⭐47) · `Plugin`
@@ -551,7 +552,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 341 main-catalog projects, **82 have historical scores (24.0%)** and 259 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 342 main-catalog projects, **82 have historical scores (24.0%)** and 260 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

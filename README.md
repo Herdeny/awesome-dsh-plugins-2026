@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2026?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2026)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-23](https://img.shields.io/badge/last--updated-2026--12--23-brightgreen.svg)
-![Projects: 372](https://img.shields.io/badge/projects-372-orange.svg)
+![Last updated: 2026-12-24](https://img.shields.io/badge/last--updated-2026--12--24-brightgreen.svg)
+![Projects: 373](https://img.shields.io/badge/projects-373-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **372 个项目**：主目录 341 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **373 个项目**：主目录 342 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -280,6 +280,7 @@
 
 ## 💰 模型与额度
 
+- [AleksRoyal/dsh-gigachat](https://github.com/AleksRoyal/dsh-gigachat) - 将 Cloud.ru Foundation Models 与 Sber GigaChat API 接为 DSH 模型提供商，支持流式回复、工具调用和模型发现；请求发往所配置的外部服务，需对应 API/授权密钥，按服务计费，GigaChat 可能需要额外受信 CA (⭐0) · `插件`
 - [amlyczz/dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) - Google Antigravity (agy CLI) 模型桥接插件：多账号智能池化、流式对话/思考/工具活动/用量，界面内 Google OAuth 登录 (⭐42) · `插件`
 - [Axiaohungry/dsh-llm-workbuddy](https://github.com/Axiaohungry/dsh-llm-workbuddy) - 在 DSH 中使用 WorkBuddy API 作为 LLM 提供商（当公司只提供 WorkBuddy 积分时的选择） (⭐28) · `插件`
 - [BeforeWave/dsh-with-chatgpt](https://github.com/BeforeWave/dsh-with-chatgpt) - 把 ChatGPT 的推理能力带到本地代码库：直接工作，或把大型任务委派给 DSH (⭐47) · `插件`
@@ -551,7 +552,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 341 个项目中，**82 个有历史评分记录（24.0%）**，259 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 342 个项目中，**82 个有历史评分记录（24.0%）**，260 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
