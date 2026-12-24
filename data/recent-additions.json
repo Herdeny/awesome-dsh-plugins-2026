@@ -460,5 +460,12 @@
     "commit": "fa790d092e41c18d53d844d8423aeb3e62423148",
     "zh": "跨会话保留项目约定及原话来源",
     "en": "Keep project agreements and source quotes across sessions"
+  },
+  {
+    "repo": "AleksRoyal/dsh-gigachat",
+    "added_on": "2026-12-24",
+    "commit": "00db38cf85e464d70e4fd819c0f75e077e1841e6",
+    "zh": "接入 Cloud.ru 与 GigaChat 模型服务",
+    "en": "Connect Cloud.ru and GigaChat model services"
   }
 ]
