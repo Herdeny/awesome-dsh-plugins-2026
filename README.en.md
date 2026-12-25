@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-24](https://img.shields.io/badge/last--updated-2026--12--24-brightgreen.svg)
-![Projects: 373](https://img.shields.io/badge/projects-373-orange.svg)
+![Last updated: 2026-12-25](https://img.shields.io/badge/last--updated-2026--12--25-brightgreen.svg)
+![Projects: 374](https://img.shields.io/badge/projects-374-orange.svg)
 
 <!-- catalog-summary:start -->
-**373 projects**: 342 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**374 projects**: 343 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -238,6 +238,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [yyyyukari/dsh-plugin-workshop](https://github.com/yyyyukari/dsh-plugin-workshop) - Steam Workshop-style plugin browser for the DSH Web UI: zero-server GitHub-powered search, trending windows, bilingual translation and tiered one-click install/update/uninstall (⭐25) · `Plugin`
 - [zebbkira/dsh-browser-context](https://github.com/zebbkira/dsh-browser-context) - Browse sources in the DSH Desktop sidebar and add article text, WeCom selections, accessible Bilibili subtitles, or screenshots to the conversation draft with source details for review before sending (⭐0) · `Plugin`
 - [zebbkira/dsh-skills-mcp-manager](https://github.com/zebbkira/dsh-skills-mcp-manager) - "Skills & MCP" card for the DSH Web GUI: manage skills and MCP servers from the browser inside the Web UI plugins settings group (⭐23) · `Plugin`
+- [zmq6931/dsh-chat-font-zoom-ad](https://github.com/zmq6931/dsh-chat-font-zoom-ad) - Adds A−/A+ controls to the DSH Web composer for 10–45 px chat and draft text sizing; extended sizes are stored in the local browser; install via npm (⭐0) · `Plugin`
 
 <a id="themes-appearance"></a>
 
@@ -552,7 +553,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 342 main-catalog projects, **82 have historical scores (24.0%)** and 260 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 343 main-catalog projects, **82 have historical scores (23.9%)** and 261 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

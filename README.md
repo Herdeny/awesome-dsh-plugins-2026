@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-24](https://img.shields.io/badge/last--updated-2026--12--24-brightgreen.svg)
-![Projects: 373](https://img.shields.io/badge/projects-373-orange.svg)
+![Last updated: 2026-12-25](https://img.shields.io/badge/last--updated-2026--12--25-brightgreen.svg)
+![Projects: 374](https://img.shields.io/badge/projects-374-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **373 个项目**：主目录 342 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **374 个项目**：主目录 343 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -238,6 +238,7 @@
 - [yyyyukari/dsh-plugin-workshop](https://github.com/yyyyukari/dsh-plugin-workshop) - Steam 创意工坊式 DSH Web UI 插件浏览器：零服务器、GitHub 驱动搜索、热度/飙升窗口、双语翻译与分级预检的一键安装/更新/卸载 (⭐25) · `插件`
 - [zebbkira/dsh-browser-context](https://github.com/zebbkira/dsh-browser-context) - 在 DSH Desktop 侧栏浏览资料，将网页正文、企微选区、可访问的 B 站字幕或截图连同来源加入会话草稿，发送前可预览 (⭐0) · `插件`
 - [zebbkira/dsh-skills-mcp-manager](https://github.com/zebbkira/dsh-skills-mcp-manager) - DSH Web GUI 的「技能与 MCP」管理卡片：在设置页的 Web UI 插件分组内于浏览器里管理技能与 MCP (⭐23) · `插件`
+- [zmq6931/dsh-chat-font-zoom-ad](https://github.com/zmq6931/dsh-chat-font-zoom-ad) - 在 DSH Web 聊天输入栏添加 A−/A+ 字号控件，10–45 px 调整正文与草稿显示，扩展字号保存在本地浏览器；npm 安装 (⭐0) · `插件`
 
 <a id="themes-appearance"></a>
 
@@ -552,7 +553,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 342 个项目中，**82 个有历史评分记录（24.0%）**，260 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 343 个项目中，**82 个有历史评分记录（23.9%）**，261 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
