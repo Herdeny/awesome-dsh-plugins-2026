@@ -7,11 +7,11 @@ A continuously maintained, task-oriented directory of DeepSeek Harness (DSH) plu
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-25](https://img.shields.io/badge/last--updated-2026--12--25-brightgreen.svg)
-![Projects: 374](https://img.shields.io/badge/projects-374-orange.svg)
+![Last updated: 2026-12-26](https://img.shields.io/badge/last--updated-2026--12--26-brightgreen.svg)
+![Projects: 375](https://img.shields.io/badge/projects-375-orange.svg)
 
 <!-- catalog-summary:start -->
-**374 projects**: 343 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
+**375 projects**: 344 in the main catalog and 31 ecosystem resources. Entry types and install methods vary; inclusion does not imply a successful runtime test.
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -160,6 +160,7 @@ Entries within each category are sorted **by repository name, case-insensitively
 - [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) - dsh-Openwrite: OpenWrite's novel-writing plugin for DeepSeek Harness — unified creation Agent, 90 fiction tools, a native workbench and a standard review DAG (⭐691) · `Plugin`
 - [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - Uses a configured model to generate storyboards and subtitles, then renders and exports MP4 locally via a browser and FFmpeg (⭐6) · `Plugin`
 - [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) - Generate images directly in DeepSeek Harness chats (⭐320) · `Plugin`
+- [sonhoang23/dsh-mindmap](https://github.com/sonhoang23/dsh-mindmap) - Native Markdown mind map previews in DSH Web with zoom, layouts, folding and MD/SVG/PNG export; optional Better Sidebar integration supports version-checked file saves. Experimental source install; requires Node ≥24.9 and pnpm (⭐8) · `Plugin`
 - [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) - Novel writing and short-drama production for DSH, powered by Oh Story and Drama Skills (⭐649) · `Mixed`
 - [zhaiyateng/dsh-design-skills](https://github.com/zhaiyateng/dsh-design-skills) - Design-aesthetics skill pack for DSH: dark-saas, Apple-minimal, neo-neumorphism, brutalism, glassmorphism and Japanese-minimal — keeps vibe-coded sites off the AI look (⭐22) · `Skill`
 - [zseven-w/dsh-openpencil](https://github.com/zseven-w/dsh-openpencil) - OpenPencil preview, inspect and edit plugin (⭐200) 🛡️QC:64 🟡 · `Plugin`
@@ -553,7 +554,7 @@ Companion tools, guides, distributions and other ecosystem resources, outside th
 ## Evaluation notes & coverage
 
 <!-- qc-summary:start -->
-Of 343 main-catalog projects, **82 have historical scores (23.9%)** and 261 have no score listed. The 31 ecosystem resources are outside this coverage figure.
+Of 344 main-catalog projects, **82 have historical scores (23.8%)** and 262 have no score listed. The 31 ecosystem resources are outside this coverage figure.
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36

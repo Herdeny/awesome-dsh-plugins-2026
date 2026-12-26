@@ -7,11 +7,11 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub stars](https://img.shields.io/github/stars/Herdeny/awesome-dsh-plugins-2027?style=social)](https://github.com/Herdeny/awesome-dsh-plugins-2027)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Last updated: 2026-12-25](https://img.shields.io/badge/last--updated-2026--12--25-brightgreen.svg)
-![Projects: 374](https://img.shields.io/badge/projects-374-orange.svg)
+![Last updated: 2026-12-26](https://img.shields.io/badge/last--updated-2026--12--26-brightgreen.svg)
+![Projects: 375](https://img.shields.io/badge/projects-375-orange.svg)
 
 <!-- catalog-summary:start -->
-收录 **374 个项目**：主目录 343 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
+收录 **375 个项目**：主目录 344 个，生态资源 31 个。项目类型与安装方式不同，收录不代表已通过运行测试。
 <!-- catalog-summary:end -->
 
 <a id="find-by-need"></a>
@@ -160,6 +160,7 @@
 - [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) - dsh-Openwrite：OpenWrite 的 DeepSeek Harness 小说创作插件，含统一创作 Agent、90 个小说工具、原生工作台与标准审稿 DAG (⭐691) · `插件`
 - [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - 用已配置的模型生成分镜与字幕，通过本机浏览器和 FFmpeg 渲染并导出 MP4 (⭐6) · `插件`
 - [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) - 在 DSH 对话中直接生成图片 (⭐320) · `插件`
+- [sonhoang23/dsh-mindmap](https://github.com/sonhoang23/dsh-mindmap) - DSH Web 原生 Markdown 思维导图预览，支持缩放、布局、折叠及 MD/SVG/PNG 导出；可选 Better Sidebar 集成支持受版本校验保护的文件保存。实验性源码安装，需 Node ≥24.9 与 pnpm (⭐8) · `插件`
 - [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) - 小说创作与短剧生产插件：由 Oh Story 与 Drama Skills 驱动的写作工作流 (⭐649) · `复合项目`
 - [zhaiyateng/dsh-design-skills](https://github.com/zhaiyateng/dsh-design-skills) - 设计美学技能包：dark-saas / Apple 极简 / 新拟态 / 粗野主义 / 玻璃拟态 / 日式极简 6 种风格，让 Vibe Coding 网站告别「AI 味」 (⭐22) · `Skill`
 - [zseven-w/dsh-openpencil](https://github.com/zseven-w/dsh-openpencil) - OpenPencil 预览、检查与编辑插件 (⭐200) 🛡️QC:64 🟡 · `插件`
@@ -553,7 +554,7 @@
 ## 评测说明与覆盖率
 
 <!-- qc-summary:start -->
-主目录 343 个项目中，**82 个有历史评分记录（23.9%）**，261 个未标注评分；31 个生态资源不计入此覆盖率。
+主目录 344 个项目中，**82 个有历史评分记录（23.8%）**，262 个未标注评分；31 个生态资源不计入此覆盖率。
 
 - 🟢 70-100: 6
 - 🟡 50-69: 36
