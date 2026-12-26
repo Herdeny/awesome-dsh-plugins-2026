@@ -474,5 +474,12 @@
     "commit": "e9743bc381c4f1ba895235e59b905e77038ab222",
     "zh": "输入栏 A−/A+ 调整聊天正文与草稿字号",
     "en": "Adjust conversation and draft font sizes with composer controls"
+  },
+  {
+    "repo": "sonhoang23/dsh-mindmap",
+    "added_on": "2026-12-26",
+    "commit": "41f4eb14f332245153140850de6cf5da7740ba29",
+    "zh": "将 Markdown 文件预览为交互式思维导图",
+    "en": "Preview Markdown files as interactive mind maps"
   }
 ]
